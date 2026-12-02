@@ -1,0 +1,151 @@
+> ✅ **This is the official BioNode repository** · [github.com/smabdullahfaraby/bionode](https://github.com/smabdullahfaraby/bionode) · Website: [smabdullahfaraby.github.io/bionode](https://smabdullahfaraby.github.io/bionode/)
+
+<p align="center">
+  <img src="photos/bionode_logo.png" alt="BioNode" height="110">
+</p>
+
+<h3 align="center">Waste in. Vehicle fuel and fertiliser out.</h3>
+
+<p align="center">
+  A containerised micro-refinery designed to turn six kinds of organic waste into vehicle-grade biomethane (BioCNG) and bio-fertiliser, with software doing the chemist's job.<br>
+  Selected for the <b>Bangladesh Innovates pavilion at CES 2027</b> (Las Vegas, 6–9 January 2027) · Innovation 3 of 16 · BEAR Summit 2026, CES Pavilion Top 10
+</p>
+
+<p align="center">
+  <a href="https://smabdullahfaraby.github.io/bionode/"><b>🌐 Document room</b></a> ·
+  <a href="https://smabdullahfaraby.github.io/bionode/BioNode_OS_Dashboard.html"><b>📊 BioNode OS dashboard (live demo, simulated data)</b></a> ·
+  <a href="docs/BioNode_Project_Brief.pdf"><b>📄 Project brief</b></a>
+</p>
+
+![BioNode OS dashboard, running on simulated data](photos/BioNode_OS_dashboard.png)
+<p align="center"><sub>BioNode OS dashboard. <b>Simulation only: not connected to real equipment.</b> No node has been built yet.</sub></p>
+
+---
+
+## The problem
+
+Bangladesh imports more of its fuel every year, while the material to make fuel rots in markets and canals or is burned in fields.
+
+| | |
+|---|---|
+| **36%** of the gas in the national grid was imported LNG in FY 2025-26 (provisional) | [Petrobangla, via Bonik Barta](https://en.bonikbarta.com/business/9FVioHqD7L1jXJe0) |
+| **30%+** of inland waterways are choked by water hyacinth | Team estimate; source to be added |
+| **Millions of tonnes** of rice straw are burned every season | Team estimate; source to be added |
+| **Thousands of tonnes** of market waste rot in Dhaka every day | Team estimate; source to be added |
+
+**Why biogas failed before:** plants were built for one kind of waste. When the season changed or a supplier left, the reactor's chemistry drifted, acid built up and the plant stopped.
+
+## The solution
+
+One machine that does not care what it is fed. BioNode blends whatever waste arrives that day, and its software, **BioNode OS**, re-tunes the blend so the reactor stays healthy.
+
+![From six wastes to fuel and fertiliser](photos/BioNode_process_six_wastes_to_fuel.png)
+
+## Features
+
+- **Omnivorous:** six waste streams (market waste, rice straw, water hyacinth, banana stem, poultry litter and dung, agro-mill waste) in one reactor
+- **Software replaces the chemist:** BioNode OS reads acidity, temperature, gas quality and flow continuously and adjusts the blend
+- **Early warning:** spots a souring reactor before it fails, and corrects the feed
+- **Vehicle-grade output:** gas upgraded to methane and compressed to 200 bar
+- **Sited at the waste:** containerised and fabricated in Bangladesh, placed at a market gate, mill yard or terminal
+- **Paid to take the waste:** markets and mills pay a collection fee, and the node sells fuel and fertiliser
+
+## Design figures (estimates)
+
+| | |
+|---|---|
+| Waste per node | about 5 tonnes a day |
+| BioCNG per node | about 73,000 m³ a year (about 200 m³ a day) |
+| Fuel pressure | 200 bar |
+| Co-product | Bio-fertiliser from the digestate |
+
+These are engineering estimates from published co-digestion yields. They will be replaced with measured data from the prototype reactor.
+
+## Working today vs. planned
+
+| Part | Status |
+|---|---|
+| BioNode OS dashboard and control logic | ✅ **Working software**, on simulated data only |
+| Process design for six feedstocks | 📐 **Design** |
+| Node cost model | 📊 **Estimate** from published yields |
+| Bench reactor | ⏳ **Next step**; not built |
+| Full chain to a filled 200-bar cylinder | ⏳ **Planned** |
+| Node-1 on a waste contract | ⏳ **Planned** |
+
+Progress, test methods and results are tracked in **[EVIDENCE.md](EVIDENCE.md)**.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| **Process** | Blending → anaerobic digestion → gas upgrading → multi-stage compression to 200 bar |
+| **BioNode OS** | Real-time sensing, edge control that keeps running through power cuts, early warning, blend optimisation, gas forecasting, energy management and predictive maintenance |
+| **Dashboard demo** | A single HTML file that runs in any browser, on simulated reactor data |
+| **Safety and licensing** | 200-bar gas under the Department of Explosives and BSTI licensing pathway |
+
+## Try it
+
+**Online:** open the [document room](https://smabdullahfaraby.github.io/bionode/) or the [BioNode OS dashboard](https://smabdullahfaraby.github.io/bionode/BioNode_OS_Dashboard.html).
+
+### Demo guide (2 minutes)
+
+1. Press **▶ Start simulation**. Simulated feed, digestion, gas cleaning and compression values begin to move.
+2. Look at the **six-waste blend**: the planned control logic holds the carbon-to-nitrogen ratio as the simulated mix changes.
+3. Press **Inject: pH drop (souring)**. The decision log shows how BioNode OS is designed to spot the problem, cut the feed and bring the reactor back.
+4. Try the other faults: **H₂S surge**, **feed contamination** and **temperature spike**.
+
+Everything on the dashboard is simulated. It is not connected to any reactor.
+
+**Offline:** click **Code → Download ZIP**, unzip it, and open `index.html` or `BioNode_OS_Dashboard.html` in a browser. No installation is needed.
+
+## What is in this repository
+
+| Path | What it is |
+|---|---|
+| `index.html` | Document room (published with GitHub Pages) |
+| `BioNode_OS_Dashboard.html` | BioNode OS dashboard demo on simulated data |
+| `docs/BioNode_CES2027_Product_Information.pdf` | CES 2027 product information sheet (2 pages) |
+| `docs/BioNode_Project_Brief.pdf` | Project brief, version 3.1 (7 pages) |
+| `docs/BioNode_Flyer.pdf`, `docs/BioNode_Flyer.png` | One-page flyer |
+| `EVIDENCE.md` | Evidence log: milestones, test plan, measured results and what is not yet verified |
+| `photos/` | Logos, process diagram and dashboard screenshot |
+| `assets/` | Fonts and images used by the document room |
+
+## Status
+
+**Done:** the process design for six feedstocks, a node cost model built from published yields, and BioNode OS running on simulated reactor data.
+**Next:** the prototype reactor. **No reactor has been built yet**, and nothing has been measured on a real reactor.
+
+## Roadmap
+
+| Years | Stage | What |
+|---|---|---|
+| 2027 | Prove | CES 2027; a bench reactor with measured data; the full chain to a filled 200-bar cylinder |
+| 2028–2029 | Cluster | Node-1 on a waste contract; a Dhaka pilot |
+| 2030–2032 | Fleet | Nodes across Bangladesh; BioNode OS licensed to other operators |
+| 2033–2036 | Export | Nodes for countries with the same problem |
+
+## Business model
+
+About half from **BioCNG fuel**, sold on site at about 10% below the CNG pump price (planned), and about half from **waste-collection fees and bio-fertiliser**. Later: BioNode OS licensing, node export and carbon credits.
+
+## Team
+
+**Mohammed Towhiduzzaman**, founder and team lead · **S.M. Abdullah**, co-founder (business) · **Abir Chowdhury**, co-founder, who originated the idea · with the wider founding team. The team studied at Aalborg University, KUET, AIUB, IIUC and the University of Dhaka.
+
+## Investors and partners
+
+The investor deck, the node cost model and the prototype plan are shared on request under a short NDA. Write to bionodebd@gmail.com.
+
+## Sources
+
+- Share of imported LNG in Bangladesh's grid gas, FY 2025-26: [Bonik Barta, from Petrobangla figures](https://en.bonikbarta.com/business/9FVioHqD7L1jXJe0)
+- Node yield and cost figures are engineering estimates from published co-digestion yields. They will be replaced with measured data; see [EVIDENCE.md](EVIDENCE.md).
+
+## Contact
+
+bionodebd@gmail.com · bionode.org
+
+## Copyright
+
+© 2026 the BioNode founders. All rights reserved. Published for viewing only; see [`LICENSE.md`](LICENSE.md). Some documents were prepared with the help of AI tools.
