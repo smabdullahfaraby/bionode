@@ -76,7 +76,12 @@ h2{font-family:"Montserrat";font-weight:800;font-size:clamp(23px,3vw,30px);line-
 footer{margin-top:56px;background:#fff;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding-top:24px;padding-bottom:28px;font-size:14px;color:var(--muted)}
 footer img{height:40px;display:block}
-@media(max-width:900px){.request{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.flow{flex-direction:column;gap:6px}.flow>i{transform:rotate(90deg);flex-basis:18px}}
+.film{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start}
+.film video{width:100%;aspect-ratio:16/9;display:block;border-radius:14px;background:#000;box-shadow:0 10px 30px rgba(11,59,54,.18)}
+.film .panel p{font-size:15.5px;color:#41544f;margin:0 0 14px}
+.film .panel ol{margin:0 0 16px;padding-left:20px;font-size:15.5px;color:#41544f}
+.film .panel li{margin:4px 0}
+@media(max-width:900px){.request,.film{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.flow{flex-direction:column;gap:6px}.flow>i{transform:rotate(90deg);flex-basis:18px}}
 @media(max-width:600px){body{font-size:16px}.wrap{padding:0 16px}nav{display:none}header.top img{height:40px}.cards{grid-template-columns:1fr}.hero .wrap{padding-top:40px;padding-bottom:44px}.hero:after{width:200px;height:200px;right:-90px;top:auto;bottom:-60px}.facts{grid-template-columns:1fr}.partners img{height:38px}section{padding-top:42px}}
 </style>
 </head>
@@ -84,7 +89,7 @@ footer img{height:40px;display:block}
 <header class="top">
   <div class="wrap">
     <img src="assets/img/bionode_logo.png" alt="BioNode">
-    <nav aria-label="Sections"><a href="#documents">Documents</a><a href="#how">How it works</a><a href="#status">Status</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Sections"><a href="#film">Film</a><a href="#documents">Documents</a><a href="#how">How it works</a><a href="#status">Status</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -98,6 +103,33 @@ footer img{height:40px;display:block}
 </div>
 
 <main>
+  <section id="film">
+    <div class="wrap">
+      <div class="label">Film · 2 min 17 s</div>
+      <h2>BioNode in two minutes.</h2>
+      <p class="lead">Why Bangladesh burns its waste and imports its gas, why biogas plants failed before, and how one BioNode turns six kinds of waste into vehicle fuel and fertiliser.</p>
+      <div class="film">
+        <video controls preload="none" playsinline poster="assets/img/film_poster.jpg">
+          <source src="video/BioNode_CES2027_film_v2_720p.mp4" type="video/mp4">
+          <track kind="captions" src="video/BioNode_CES2027_film_v2_EN.vtt" srclang="en" label="English">
+          Your browser cannot play this video. <a href="video/BioNode_CES2027_film_v2_720p.mp4">Download it</a>.
+        </video>
+        <div class="panel">
+          <span class="tag sim">Animated illustration · simulated data</span>
+          <h3 style="margin-top:6px">What the film shows</h3>
+          <ol>
+            <li>The waste problem and imported LNG</li>
+            <li>Why single-waste biogas plants stop</li>
+            <li>The four steps: blend, digest, clean, compress</li>
+            <li>How a node earns, and where BioNode is today</li>
+          </ol>
+          <p>The animations illustrate the BioNode design. No BioNode reactor has been built yet; BioNode OS is shown on simulated data.</p>
+          <div class="btns"><a class="btn solid" href="video/BioNode_CES2027_film_v2_720p.mp4" download>Download the film</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="documents">
     <div class="wrap">
       <div class="label">Documents</div>
@@ -199,7 +231,7 @@ footer img{height:40px;display:block}
           <h3>Contact</h3>
           <p>Mohammed Towhiduzzaman<br>Team lead, BioNode</p>
           <p><a href="mailto:bionodebd@gmail.com">bionodebd@gmail.com</a></p>
-          <p>bionode.org</p>
+          <p><a href="https://smabdullahfaraby.github.io/bionode/">smabdullahfaraby.github.io/bionode</a></p>
         </div>
       </div>
     </div>
