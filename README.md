@@ -136,7 +136,7 @@ About half from **BioCNG fuel**, sold on site at about 10% below the CNG pump pr
 
 ## Team
 
-**Mohammed Towhiduzzaman**, lead founder and team lead · **S.M. Abdullah**, co-founder (business and fundraising) · **Abir Chowdhury**, co-founder, who originated the idea · with the wider founding team. The team studied at Aalborg University, KUET, AIUB, IIUC and the University of Dhaka.
+**Mohammed Towhiduzzaman**, lead founder, Managing Director and CTO · **S.M. Abdullah**, co-founder, Chairman and COO · **Abir Chowdhury**, co-founder and CPO, who originated the idea · with the founding team: Nayeem, Tanzil Ehsan (US representative), Kazi Riasat Alvee, Md Tasfique Noor, M K Fahim Sahariar and Zahid Hasan. A CEO will be hired after the post-CES round. The team studied at Aalborg University, KUET, AIUB, IIUC and the University of Dhaka.
 
 ## Investors and partners
 
