@@ -73,7 +73,7 @@ These are engineering estimates from published co-digestion yields. They will be
 | BioNode OS dashboard and control logic | ✅ **Working software**, on simulated data only |
 | Process design for six feedstocks | 📐 **Design** |
 | Node cost model | 📊 **Estimate** from published yields |
-| Bench reactor | ⏳ **Next step**; not built |
+| Prototype (bench) reactor | 🔧 **Being built**; not finished |
 | Full chain to a filled 200-bar cylinder | ⏳ **Planned** |
 | Node-1 on a waste contract | ⏳ **Planned** |
 
@@ -119,7 +119,7 @@ Everything on the dashboard is simulated. It is not connected to any reactor.
 ## Status
 
 **Done:** the process design for six feedstocks, a node cost model built from published yields, and BioNode OS running on simulated reactor data.
-**Next:** the prototype reactor. **No reactor has been built yet**, and nothing has been measured on a real reactor.
+**Next:** finishing the first prototype reactor, which is being built now. **No reactor has been built yet**, and nothing has been measured on a real reactor.
 
 ## Roadmap
 
