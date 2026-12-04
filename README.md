@@ -60,7 +60,7 @@ One machine that does not care what it is fed. BioNode blends whatever waste arr
 | | |
 |---|---|
 | Waste per node | about 5 tonnes a day |
-| BioCNG per node | about 73,000 m³ a year (about 200 m³ a day) |
+| BioCNG per node | about 200 Nm³ a day; up to about 73,000 Nm³ a year at 365 operating days, about 67,000 Nm³ at 335 days (Nm³ = at atmospheric pressure, before compression) |
 | Fuel pressure | 200 bar |
 | Co-product | Bio-fertiliser from the digestate |
 
