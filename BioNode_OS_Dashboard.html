@@ -181,7 +181,7 @@
       </div>
       <div>
         <h1 class="d">BioNode <span>OS</span> <span style="font-size:12px;color:var(--dim2)">v3.0</span></h1>
-        <div class="sub">Example node (design) · 5 t/day · Multi-Feedstock AIoT Node · simulated</div>
+        <div class="sub">Example node (design) · 2 t/day · two containers · Multi-Feedstock AIoT Node · simulated</div>
       </div>
     </div>
     <div class="hr">
@@ -197,7 +197,7 @@
     <div class="blend">
       <div class="t">Blended charge</div>
       <div class="stack" id="blendStack"></div>
-      <div class="rowm"><span>Total feed</span><b><span id="totalFeed">208</span> <span style="font-size:10px;color:var(--dim2)">kg/hr</span></b></div>
+      <div class="rowm"><span>Total feed</span><b><span id="totalFeed">84</span> <span style="font-size:10px;color:var(--dim2)">kg/hr</span></b></div>
       <div class="rowm"><span>C : N ratio</span><b class="ok" id="cnRatio">24.8 : 1</b></div>
       <div class="rowm"><span>Total solids</span><b id="ts">10.4%</b></div>
       <div class="ai" id="blendAI"><b>AI:</b> holding C:N at 25:1 — hyacinth supplies moisture, straw supplies carbon.</div>
@@ -209,7 +209,7 @@
   <div class="adflow">
     <div class="adnode s1">
       <div class="st">Stage 1</div><div class="nm2 d">Hydrolysis</div><div class="mic2">Hydrolytic bacteria</div>
-      <div class="io"><b>In:</b> cellulose, protein, fat (straw and banana stem shredded and pre-treated first)<br><b>Out:</b> sugars, amino acids</div>
+      <div class="io"><b>In:</b> cellulose, protein, fat (straw and banana stem collected and shredded before the tank)<br><b>Out:</b> sugars, amino acids</div>
       <div class="livev" id="s1v">≈68% <small>VS breakdown · inferred daily from gas yield</small></div>
       <div class="bubbles" data-n="3"></div>
     </div>
@@ -237,7 +237,7 @@
     <div class="adconn">→</div>
     <div class="adout">
       <div class="t">Raw biogas</div>
-      <div class="big" id="biogasFlow">13.6<small> Nm³/h</small></div>
+      <div class="big" id="biogasFlow">5.4<small> Nm³/h</small></div>
       <div class="comp"><span id="rawCH4">60.0</span>% CH₄ · <span id="rawCO2">38.8</span>% CO₂ · 1% N₂+O₂ · ~2,000 ppm H₂S</div>
     </div>
   </div>
@@ -262,7 +262,7 @@
       <div class="sec-h"><span class="pip"></span>Simulated trends<em>rolling 60 s</em></div>
       <div class="chart"><div class="ch-h"><span>CH₄ purity — upgraded</span><b><span id="chCH4">96.5</span>%</b></div><canvas id="cCH4" height="88"></canvas></div>
       <div class="chart"><div class="ch-h"><span>Digester pH</span><b id="chPH">7.24</b></div><canvas id="cPH" height="88"></canvas></div>
-      <div class="chart"><div class="ch-h"><span>Raw biogas flow (Nm³/h)</span><b id="chFlow">13.6</b></div><canvas id="cFlow" height="88"></canvas></div>
+      <div class="chart"><div class="ch-h"><span>Raw biogas flow (Nm³/h)</span><b id="chFlow">5.4</b></div><canvas id="cFlow" height="88"></canvas></div>
     </div>
   </div>
 
@@ -325,8 +325,8 @@
   </div>
 
   <div class="foot">
-    <span class="modelled">Simulation</span> &nbsp; Example node (design) · figures are modelled design targets for a 5 t/day node — not yet measured on a built unit.<br>
-    Volumes in Nm³ (normal cubic metres, at atmospheric pressure before compression). Design basis: 5 t/day of waste → about 326 Nm³ of raw biogas → about 200 Nm³ of BioCNG a day.<br>
+    <span class="modelled">Simulation</span> &nbsp; Example node (design) · figures are modelled design targets for a 2 t/day node in two containers — not yet measured on a built unit.<br>
+    Volumes in Nm³ (normal cubic metres, at atmospheric pressure before compression). Design basis: 2 t/day of waste → about 131 Nm³ of raw biogas → about 80 Nm³ of BioCNG a day.<br>
     <b>Team BioNode · smabdullahfaraby.github.io/bionode · bionodebd@gmail.com</b>
   </div>
 
@@ -337,12 +337,12 @@
   "use strict";
   // ---------- feedstock definitions (the 6-waste blend) ----------
   var FEEDS = [
-    {em:"🛒", nm:"Kacha bazar", rate:62, y:"80–120 m³/t", col:"#a3e635"},
-    {em:"🌾", nm:"Rice straw",  rate:28, y:"200–300 m³/t", col:"#7cc02e"},
-    {em:"🌿", nm:"Water hyacinth", rate:40, y:"25–30 m³/t", col:"#3fc39a"},
-    {em:"🍌", nm:"Banana stem", rate:24, y:"50–70 m³/t", col:"#1fa596"},
-    {em:"🐔", nm:"Poultry & dairy", rate:34, y:"25–120 m³/t", col:"#2bb3a3"},
-    {em:"🏭", nm:"Mill waste",  rate:20, y:"60–150 m³/t", col:"#6fd07a"}
+    {em:"🛒", nm:"Kacha bazar", rate:25, y:"80–120 m³/t", col:"#a3e635"},
+    {em:"🌾", nm:"Rice straw",  rate:11, y:"200–300 m³/t", col:"#7cc02e"},
+    {em:"🌿", nm:"Water hyacinth", rate:16, y:"25–30 m³/t", col:"#3fc39a"},
+    {em:"🍌", nm:"Banana stem", rate:10, y:"50–70 m³/t", col:"#1fa596"},
+    {em:"🐔", nm:"Poultry & dairy", rate:14, y:"25–120 m³/t", col:"#2bb3a3"},
+    {em:"🏭", nm:"Mill waste",  rate:8, y:"60–150 m³/t", col:"#6fd07a"}
   ];
   var grid = document.getElementById('feedgrid');
   var blend = grid.querySelector('.blend');
@@ -393,7 +393,7 @@
 
   // ---------- state ----------
   var running=false, t=0;
-  var base={pH:7.24,temp:37.4,ch4:96.5,co2:38.8,h2s:1.8,fostac:0.28,flow:13.6,bar:200,dew:-45,co2rem:97.0,hsp:8,o2:0.4,buf:6.5,cdt:118,stor:200};
+  var base={pH:7.24,temp:37.4,ch4:96.5,co2:38.8,h2s:1.8,fostac:0.28,flow:5.44,bar:200,dew:-45,co2rem:97.0,hsp:8,o2:0.4,buf:6.5,cdt:118,stor:200};
   var cur=Object.assign({},base);
   var prod={gas:0,waste:0,cyl:0,co2off:0};
   var fault=null, faultT=0;
@@ -409,7 +409,7 @@
   var NORMAL=[
     ['ok','Blend optimizer: C:N held at 25:1 (hyacinth +2%)'],
     ['ok','Methanogen guard: FOS/TAC 0.28 at last titration — stable'],
-    ['ok','Feed controller: nominal at 208 kg/hr'],
+    ['ok','Feed controller: nominal at 84 kg/hr'],
     ['ok','H₂S polish: carbon filter 71% life left — 1.8 ppm to compressor'],
     ['ok','O₂ after air dosing 0.4% — below 1% limit'],
     ['ok','CH₄ trim: membrane stage-2 pressure +0.2 bar → purity 96.6%'],
@@ -447,14 +447,14 @@
   function redraw(){
     draw('cCH4',hist.ch4,'#a3e635',90,99);
     draw('cPH',hist.ph,'#1fa596',6.6,7.6);
-    draw('cFlow',hist.flow,'#7cc02e',9,17);
+    draw('cFlow',hist.flow,'#7cc02e',3.5,7.5);
   }
 
   // ---------- fault system ----------
   var FAULTS={
     ph:{name:'pH DROP — reactor souring',sensor:'pH',
       detect:'⚠ Anomaly: pH falling, FOS/TAC rising toward 0.6 — VFA build-up detected',
-      act:['↳ Action: cut feed rate 208→150 kg/hr','↳ Action: dose alkalinity buffer','↳ Action: raise hyacinth share for moisture/C:N'],
+      act:['↳ Action: cut feed rate 84→60 kg/hr','↳ Action: dose alkalinity buffer','↳ Action: raise hyacinth share for moisture/C:N'],
       recover:'✔ Recovered: pH 7.2, FOS/TAC 0.30 — methanogens stable'},
     h2s:{name:'H₂S SURGE',sensor:'h2s',
       detect:'⚠ Anomaly: H₂S to compressor 35 ppm — polishing filter saturating',
@@ -513,12 +513,12 @@
     cur.stor = clamp(base.stor + rnd(2), 0,260);
     cur.fostac=clamp(base.fostac+rnd(.01)+ (off.fostac||0),0.1,0.95);
     cur.co2  = clamp(base.co2  + rnd(.6), 30,48);
-    cur.flow = clamp(base.flow + rnd(.35), 9,17);
+    cur.flow = clamp(base.flow + rnd(.15), 3.5,7.5);
     cur.ch4  = clamp(base.ch4  + rnd(.15) + (off.ch4||0), 88,99);
 
     // feed rates jitter + blend bars
     var total=0; var rates=[];
-    FEEDS.forEach(function(f,i){ var r=Math.round(f.rate + rnd(2)); rates.push(r); total+=r; });
+    FEEDS.forEach(function(f,i){ var r=Math.round(f.rate + rnd(1)); rates.push(r); total+=r; });
     var maxr=Math.max.apply(null,rates);
     rates.forEach(function(r,i){ document.getElementById('fr'+i).textContent=r; document.getElementById('fb'+i).style.width=(r/maxr*100)+'%'; document.getElementById('seg'+i).style.width=(r/total*100)+'%'; });
     document.getElementById('totalFeed').textContent=total;
@@ -558,10 +558,10 @@
     redraw();
 
     // production counters: each 1.5 s tick = 90 s of plant time (60x speed)
-    // 13.6 Nm3/h raw x 0.6126 = about 8.3 Nm3/h BioCNG (200 Nm3/day); 5 t/day of waste
+    // 5.44 Nm3/h raw x 0.6126 = about 3.3 Nm3/h BioCNG (80 Nm3/day); 2 t/day of waste
     var plantH = 90/3600;
     var bio = cur.flow*0.6126*plantH;          // Nm3 BioCNG this tick
-    prod.gas += bio; prod.waste += 5*90/86400; // t of waste
+    prod.gas += bio; prod.waste += 2*90/86400; // t of waste
     prod.co2off += bio*0.965*1.96;             // kg fossil CO2 from burning the same CH4
     prod.cyl = Math.floor(prod.gas/12);        // about 12 Nm3 in a 60-litre cylinder at 200 bar
     document.getElementById('pGas').textContent=prod.gas.toFixed(1);
@@ -602,7 +602,7 @@
 
   // initial paint
   redraw();
-  FEEDS.forEach(function(f,i){ document.getElementById('fb'+i).style.width='80%'; document.getElementById('seg'+i).style.width=(f.rate/208*100)+'%'; });
+  FEEDS.forEach(function(f,i){ document.getElementById('fb'+i).style.width='80%'; document.getElementById('seg'+i).style.width=(f.rate/84*100)+'%'; });
   window.addEventListener('resize',redraw);
   // start straight away, so the page is never empty
   start();

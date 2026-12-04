@@ -42,12 +42,12 @@ Each test has a method and a pass rule written **before** the test is run.
 
 | Figure | Type |
 |---|---|
-| About 5 tonnes of waste a day per node | Design capacity |
-| About 200 Nm³ of BioCNG a day per node (up to about 73,000 Nm³ a year at 365 operating days; about 67,000 at 335) | Estimate from published co-digestion yields |
+| About 2 tonnes of waste a day per node, in about two shipping containers | Design capacity |
+| About 80 Nm³ of BioCNG a day per node (up to about 29,200 Nm³ a year at 365 operating days; about 26,800 at 335) | Estimate from published co-digestion yields |
 | 200 bar | Design pressure |
 | BioCNG sold at about 10% below the CNG pump price | Business plan |
-| Waste fees and fertiliser cover a node's running cost | Cost model estimate |
-| About 300 nodes → about 60,000 Nm³ of fuel a day | Scenario |
+| Waste fees and fertiliser cover most (over 80%) of a node's running cost | Cost model estimate |
+| About 300 nodes of 2 tonnes → about 600 tonnes of waste and about 24,000 Nm³ of fuel a day | Scenario |
 | Every value on the BioNode OS dashboard | Simulated |
 
 ## 5. Not yet verified

@@ -59,8 +59,8 @@ One machine that does not care what it is fed. BioNode blends whatever waste arr
 
 | | |
 |---|---|
-| Waste per node | about 5 tonnes a day |
-| BioCNG per node | about 200 Nm³ a day; up to about 73,000 Nm³ a year at 365 operating days, about 67,000 Nm³ at 335 days (Nm³ = at atmospheric pressure, before compression) |
+| Waste per node | about 2 tonnes a day, in about two shipping containers |
+| BioCNG per node | about 80 Nm³ a day; up to about 29,200 Nm³ a year at 365 operating days, about 26,800 Nm³ at 335 days (Nm³ = at atmospheric pressure, before compression) |
 | Fuel pressure | 200 bar |
 | Co-product | Bio-fertiliser from the digestate |
 
@@ -83,7 +83,7 @@ Progress, test methods and results are tracked in **[EVIDENCE.md](EVIDENCE.md)**
 
 | Part | Technology |
 |---|---|
-| **Process** | Blending → anaerobic digestion → gas upgrading → multi-stage compression to 200 bar |
+| **Process** | Collection and shredding (rice straw and banana stem) → blending → anaerobic digestion → gas upgrading → multi-stage compression to 200 bar |
 | **BioNode OS** | Real-time sensing, edge control that keeps running through power cuts, early warning, blend optimisation, gas forecasting, energy management and predictive maintenance |
 | **Dashboard demo** | A single HTML file that runs in any browser, on simulated reactor data |
 | **Safety and licensing** | 200-bar gas under the Department of Explosives and BSTI licensing pathway |
@@ -136,7 +136,7 @@ About half from **BioCNG fuel**, sold on site at about 10% below the CNG pump pr
 
 ## Team
 
-**Mohammed Towhiduzzaman**, founder and team lead · **S.M. Abdullah**, co-founder (business) · **Abir Chowdhury**, co-founder, who originated the idea · with the wider founding team. The team studied at Aalborg University, KUET, AIUB, IIUC and the University of Dhaka.
+**Mohammed Towhiduzzaman**, lead founder and team lead · **S.M. Abdullah**, co-founder (business and fundraising) · **Abir Chowdhury**, co-founder, who originated the idea · with the wider founding team. The team studied at Aalborg University, KUET, AIUB, IIUC and the University of Dhaka.
 
 ## Investors and partners
 
