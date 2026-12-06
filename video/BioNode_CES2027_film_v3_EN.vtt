@@ -1,76 +1,64 @@
-1
-00:00:01,200 --> 00:00:06,200
+WEBVTT
+
+00:00:01.150 --> 00:00:06.200
 Every morning, Dhaka's markets throw away mountains of vegetable waste.
 
-2
-00:00:07,710 --> 00:00:12,770
+00:00:07.660 --> 00:00:12.770
 Water hyacinth chokes the rivers. Rice straw is burned in the fields.
 
-3
-00:00:14,200 --> 00:00:18,420
+00:00:14.150 --> 00:00:18.420
 And every year, Bangladesh imports more of the gas it burns.
 
-4
-00:00:18,470 --> 00:00:23,760
+00:00:18.420 --> 00:00:23.760
 More than a third of the gas in the grid now arrives as imported LNG.
 
-5
-00:00:24,570 --> 00:00:30,010
+00:00:24.520 --> 00:00:30.010
 Biogas could close that gap. But most plants were built for one kind of waste.
 
-6
-00:00:30,060 --> 00:00:35,860
+00:00:30.010 --> 00:00:35.860
 When the season changed, the chemistry drifted, the bacteria died, and the plant stopped.
 
-7
-00:00:37,540 --> 00:00:41,040
+00:00:37.490 --> 00:00:41.040
 BioNode is designed to eat whatever arrives.
 
-8
-00:00:42,720 --> 00:00:47,500
-One containerised node, placed at the market gate or the mill yard.
+00:00:42.670 --> 00:00:48.480
+One node fits in about two shipping containers, at the market gate or the mill yard.
 
-9
-00:00:47,550 --> 00:00:56,960
+00:00:48.500 --> 00:00:51.950
+Each node takes about two tonnes of waste a day.
+
+00:00:51.950 --> 00:01:01.410
 It takes six kinds of organic waste: market waste, rice straw, water hyacinth, banana stem, poultry litter and dung, and agro-mill waste.
 
-10
-00:00:58,280 --> 00:01:07,240
+00:01:01.500 --> 00:01:06.920
+Rice straw and banana stem are collected and shredded before going to the tank.
+
+00:01:08.600 --> 00:01:17.610
 Step one: blend. BioNode OS reads the reactor in real time, and sets the recipe for whatever waste arrived that day.
 
-11
-00:01:07,290 --> 00:01:13,010
+00:01:17.610 --> 00:01:23.380
 It spots a souring reactor early, and corrects the feed before the bacteria fail.
 
-12
-00:01:13,850 --> 00:01:24,040
+00:01:24.170 --> 00:01:34.410
 Step two: digest. In a sealed tank, bacteria turn the blend into raw biogas: methane, carbon dioxide, and traces of other gases.
 
-13
-00:01:25,520 --> 00:01:32,850
+00:01:35.840 --> 00:01:43.220
 Step three: clean. The gas is dried, filtered and upgraded, until vehicle-grade methane is left.
 
-14
-00:01:33,300 --> 00:01:40,050
+00:01:43.620 --> 00:01:50.420
 Step four: compress. The fuel is filled into cylinders at 200 bar, ready for vehicles.
 
-15
-00:01:41,080 --> 00:01:45,490
+00:01:51.400 --> 00:01:55.860
 And what remains in the tank becomes bio-fertiliser for farms.
 
-16
-00:01:46,260 --> 00:01:53,400
+00:01:56.580 --> 00:02:03.770
 Every node earns at both ends. It is paid to take the waste, and it sells the fuel and the fertiliser.
 
-17
-00:01:54,040 --> 00:02:02,920
-Today, the design is complete, and BioNode OS runs on simulated reactor data. The prototype reactor is next.
+00:02:04.360 --> 00:02:14.520
+Today, the process design is done, and BioNode OS runs on simulated reactor data. The first prototype reactor is being built now.
 
-18
-00:02:04,420 --> 00:02:08,940
+00:02:14.740 --> 00:02:19.310
 From one node at a Dhaka market, to a network across the country.
 
-19
-00:02:09,600 --> 00:02:12,630
+00:02:19.920 --> 00:02:23.000
 BioNode. Waste in. Fuel out.
-

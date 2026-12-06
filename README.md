@@ -15,7 +15,7 @@
   <a href="https://smabdullahfaraby.github.io/bionode/"><b>🌐 Document room</b></a> ·
   <a href="https://smabdullahfaraby.github.io/bionode/BioNode_OS_Dashboard.html"><b>📊 BioNode OS dashboard (live demo, simulated data)</b></a> ·
   <a href="docs/BioNode_Project_Brief.pdf"><b>📄 Project brief</b></a> ·
-  <a href="https://smabdullahfaraby.github.io/bionode/#film"><b>🎬 Film (2 min 17 s)</b></a>
+  <a href="https://smabdullahfaraby.github.io/bionode/#film"><b>🎬 Film (2 min 27 s)</b></a>
 </p>
 
 ![BioNode OS dashboard, running on simulated data](photos/BioNode_OS_dashboard.png)
@@ -25,7 +25,7 @@
 
 ## The film
 
-A 2-minute-17-second animated film explains BioNode: the waste problem, why biogas plants failed before, the four steps (blend, digest, clean, compress) and the business model. Watch it on the [website](https://smabdullahfaraby.github.io/bionode/#film) or download [`video/BioNode_CES2027_film_v2_720p.mp4`](video/BioNode_CES2027_film_v2_720p.mp4). English subtitles: [`video/BioNode_CES2027_film_v2_EN.srt`](video/BioNode_CES2027_film_v2_EN.srt). The film is an animated illustration of the design; BioNode OS is shown on simulated data.
+A 2-minute-27-second animated film explains BioNode: the waste problem, why biogas plants failed before, one two-container node taking about 2 tonnes of waste a day, the four steps (blend, digest, clean, compress) and the business model. Watch it on the [website](https://smabdullahfaraby.github.io/bionode/#film) or download [`video/BioNode_CES2027_film_v3_720p.mp4`](video/BioNode_CES2027_film_v3_720p.mp4). English subtitles: [`video/BioNode_CES2027_film_v3_EN.srt`](video/BioNode_CES2027_film_v3_EN.srt). The film is an animated illustration of the design; BioNode OS is shown on simulated data.
 
 ## The problem
 
