@@ -192,6 +192,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:not([tabi
 /* each section's text shows only while it is pinned near the top, so it never slides over the drawing */
 .section-sticky{transition:opacity .35s ease}
 .section-sticky.bn-off{opacity:0}
+/* Show the first section on the very first screen instead of ScrollCraft's empty 100vh lead-in.
+   It moves up by one screen and grows by one screen, so every later section keeps its place
+   against the drawing. 1400px is section 1's scrollHeight in scrollcraft.json: keep them equal. */
+#scroll-container>.scroll-section:first-of-type{margin-top:-100vh;height:calc(1400px + 100vh)!important}
 @media (prefers-reduced-motion:reduce){.section-sticky{transition:none}}
 </style>
 </head>
@@ -468,8 +472,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:not([tabi
   if (!canvas) return;
   var ctx = canvas.getContext('2d');
 
-  var desktopCount = 240;
-  var mobileCount = 240;
+  var desktopCount = 180;
+  var mobileCount = 120;
   var hasMobile = true;
   var totalScrollHeight = 12400;
   var framesDir = 'frames';
@@ -499,11 +503,25 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:not([tabi
     drawFrame(currentFrame);
   }
 
+  // BioNode: lighter frame loading (put in by finish.mjs in place of ScrollCraft's own).
+  // Frames load four at a time: first those next to the reader, then coarse to fine across
+  // the whole scroll. Until a frame arrives, the nearest loaded frame is shown.
+  var drawnIdx = -1;
+
+  function nearestLoaded(images, index) {
+    for (var d = 0; d < images.length; d++) {
+      if (images[index - d]) return index - d;
+      if (images[index + d]) return index + d;
+    }
+    return -1;
+  }
+
   function drawFrame(index) {
     var images = getImages();
-    var img = images[index];
-    if (!img || !img.complete) return;
-    if (!img.naturalWidth || !img.naturalHeight) return;
+    var i = nearestLoaded(images, index);
+    if (i < 0) return;
+    var img = images[i];
+    drawnIdx = i;
     var cssW = window.innerWidth;
     var cssH = window.innerHeight;
     var scale = Math.max(cssW / img.naturalWidth, cssH / img.naturalHeight);
@@ -521,38 +539,51 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:not([tabi
 
   function preloadSet(count, dir, target) {
     if (!count) return;
-    var STEP = 5;
-    var keyframes = [];
-    for (var i = 0; i < count; i += STEP) keyframes.push(i);
-    var settled = 0;
+    var state = new Array(count);
+    var order = [];
+    [24, 8, 4, 2, 1].forEach(function (step) {
+      for (var i = 0; i < count; i += step) order.push(i);
+    });
+    var pos = 0, active = 0, LIMIT = 4;
 
-    function loadOne(idx) {
-      var img = new Image();
-      img.src = framePath(dir, idx);
-      img.onload = function () {
-        target[idx] = img;
-        if (idx === currentFrame) drawFrame(idx);
-      };
+    function next() {
+      var c = Math.max(0, Math.min(count - 1, currentFrame));
+      for (var d = 0; d <= 3; d++) {
+        if (c + d < count && !state[c + d]) return c + d;
+        if (c - d >= 0 && !state[c - d]) return c - d;
+      }
+      while (pos < order.length && state[order[pos]]) pos++;
+      return pos < order.length ? order[pos] : -1;
     }
 
-    keyframes.forEach(function (i) {
-      var img = new Image();
-      img.src = framePath(dir, i);
-      function advance() {
-        settled++;
-        if (settled === keyframes.length) {
-          for (var j = 0; j < count; j++) {
-            if (j % STEP !== 0) loadOne(j);
-          }
+    function done(idx, img) {
+      active--;
+      state[idx] = 2;
+      if (img) {
+        target[idx] = img;
+        if (target === getImages() && (drawnIdx < 0 || Math.abs(idx - currentFrame) < Math.abs(drawnIdx - currentFrame))) {
+          drawFrame(currentFrame);
         }
       }
-      img.onload = function () {
-        target[i] = img;
-        if (i === currentFrame) drawFrame(i);
-        advance();
-      };
-      img.onerror = advance;
-    });
+      pump();
+    }
+
+    function pump() {
+      while (active < LIMIT) {
+        var idx = next();
+        if (idx < 0) return;
+        state[idx] = 1;
+        active++;
+        (function (idx) {
+          var img = new Image();
+          img.onload = function () { done(idx, img.naturalWidth ? img : null); };
+          img.onerror = function () { done(idx, null); };
+          img.src = framePath(dir, idx);
+        })(idx);
+      }
+    }
+
+    pump();
   }
 
   var mobileLoaded = false;
