@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BioNode · Waste in. Fuel out.</title>
-  <meta name="description" content="BioNode is a two-container BioCNG micro-refinery, designed to turn six kinds of organic waste into vehicle fuel and bio-fertiliser, with software doing the chemist&#x27;s job. Bangladesh Innovates at CES 2027." />
-  <meta property="og:title" content="BioNode · Waste in. Fuel out." />
-  <meta property="og:description" content="BioNode is a two-container BioCNG micro-refinery, designed to turn six kinds of organic waste into vehicle fuel and bio-fertiliser, with software doing the chemist&#x27;s job. Bangladesh Innovates at CES 2027." />
+  <title>BioNode · The story: waste in, fuel out</title>
+  <meta name="description" content="Scroll through BioNode: how a two-container micro-refinery is designed to turn six kinds of organic waste into 200-bar vehicle fuel and bio-fertiliser, with software doing the chemist&#x27;s job. Bangladesh Innovates at CES 2027." />
+  <meta property="og:title" content="BioNode · The story: waste in, fuel out" />
+  <meta property="og:description" content="Scroll through BioNode: how a two-container micro-refinery is designed to turn six kinds of organic waste into 200-bar vehicle fuel and bio-fertiliser, with software doing the chemist&#x27;s job. Bangladesh Innovates at CES 2027." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,8 +18,8 @@
   --sc-display-weight: 800;
   --sc-display-tracking: -0.02em;
   --sc-ink: #ffffff;
-  --sc-ground: #01140f;
-  --sc-muted: rgba(255,255,255,0.78);
+  --sc-ground: #021712;
+  --sc-muted: rgba(255,255,255,0.8);
   --sc-accent: #006a4e;
   --sc-accent-text: #ffd67a;
   --sc-radius: 10px;
@@ -113,71 +113,346 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:not([tabi
 }
 
   </style>
+  <style>
+.section-sticky{padding-top:clamp(4.25rem,9vh,6.5rem);box-sizing:border-box}
+  </style>
+<link rel="icon" href="../assets/img/bionode_mark.png">
+<meta property="og:image" content="https://smabdullahfaraby.github.io/bionode/assets/img/og_card.jpg">
+<meta property="og:url" content="https://smabdullahfaraby.github.io/bionode/story/">
+<meta name="theme-color" content="#021712">
+<style>
+:root{--bn-deep:#021712;--bn-panel:#06271f;--bn-card:#0b362c;--bn-line:rgba(255,255,255,.12);--bn-green:#006a4e;--bn-leaf:#8bd450;--bn-sun:#ffd67a;--bn-ink:#fff;--bn-muted:rgba(255,255,255,.78)}
+.bn-top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:1rem;padding:.6rem clamp(1rem,4vw,2.5rem);background:linear-gradient(180deg,rgba(2,23,18,.92),rgba(2,23,18,0));font-family:Barlow,system-ui,sans-serif}
+.bn-top .bn-logo{display:inline-flex;background:#fff;border-radius:10px;padding:3px 6px}
+.bn-top .bn-logo img{display:block;height:40px;width:auto}
+.bn-top nav{margin-left:auto;display:flex;gap:.25rem}
+.bn-top nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:.55rem .8rem;border-radius:8px}
+.bn-top nav a:hover,.bn-top nav a:focus-visible{background:rgba(255,255,255,.12)}
+@media(max-width:560px){.bn-top nav .bn-hide-s{display:none}}
+
+.bn-after{position:relative;z-index:20;background:var(--bn-deep);color:var(--bn-ink);font-family:Barlow,system-ui,sans-serif;font-size:1.0625rem;line-height:1.6}
+.bn-after *{box-sizing:border-box}
+.bn-sec{padding:clamp(3.5rem,9vw,6.5rem) clamp(1.25rem,5vw,4rem);border-top:1px solid var(--bn-line)}
+.bn-sec.alt{background:var(--bn-panel)}
+.bn-wrap{max-width:1120px;margin:0 auto}
+.bn-eye{font-size:.8125rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bn-sun);margin:0 0 .6rem}
+.bn-h{font-family:Montserrat,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;font-size:clamp(1.75rem,4vw,2.75rem);margin:0 0 1rem;max-width:22ch}
+.bn-lead{color:var(--bn-muted);max-width:62ch;margin:0 0 2rem}
+.bn-note{color:var(--bn-muted);font-size:.875rem;margin:1.5rem 0 0;max-width:80ch}
+.bn-grid{display:grid;gap:1rem}
+.bn-g3{grid-template-columns:repeat(3,1fr)}.bn-g4{grid-template-columns:repeat(4,1fr)}.bn-g2{grid-template-columns:1.15fr 1fr;align-items:center;gap:clamp(1.5rem,4vw,3.5rem)}
+@media(max-width:900px){.bn-g4{grid-template-columns:1fr 1fr}.bn-g2{grid-template-columns:1fr}}
+@media(max-width:640px){.bn-g3{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.bn-g3,.bn-g4{grid-template-columns:1fr}}
+.bn-card{background:var(--bn-card);border:1px solid var(--bn-line);border-radius:14px;padding:1.25rem 1.25rem 1.1rem}
+.bn-stat b{display:block;font-family:Montserrat,system-ui,sans-serif;font-weight:800;font-size:clamp(1.75rem,3.4vw,2.4rem);line-height:1.1;color:#fff}
+.bn-stat span{display:block;color:var(--bn-muted);font-size:.95rem;margin-top:.25rem}
+.bn-stat i{display:inline-block;margin-top:.6rem;font-style:normal;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bn-leaf)}
+.bn-split{display:flex;height:46px;border-radius:10px;overflow:hidden;margin:0 0 1.5rem;font-weight:700;font-size:.95rem}
+.bn-split div{display:flex;align-items:center;padding:0 1rem}
+.bn-split .a{flex:1;background:#2e8b3e}.bn-split .b{flex:1;background:#7a5a3a}
+.bn-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.bn-list li{display:flex;gap:.75rem;align-items:flex-start;color:var(--bn-muted)}
+.bn-list li b{color:#fff}
+.bn-num{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bn-green);color:#fff;font-weight:700;font-size:.9rem}
+.bn-fig{margin:0}
+.bn-fig img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--bn-line)}
+.bn-fig figcaption{color:var(--bn-muted);font-size:.875rem;margin-top:.6rem}
+.bn-badge{display:inline-block;min-width:76px;text-align:center;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.25rem .5rem;border-radius:6px;margin-right:.75rem;flex:none}
+.bn-done{background:#2e8b3e;color:#fff}.bn-build{background:#ffd67a;color:#21180a}.bn-sel{background:#0d5c52;color:#fff;border:1px solid #2aa58a}.bn-plan{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}.bn-not{background:#5a2330;color:#fff}
+.bn-status{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.bn-status li{display:flex;align-items:flex-start;color:var(--bn-muted)}
+.bn-status li b{color:#fff}
+.bn-road{counter-reset:none}
+.bn-road .bn-card h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;font-size:1.1rem;margin:.2rem 0 .6rem}
+.bn-road .bn-card .yr{font-weight:700;color:var(--bn-sun);font-size:.9rem;letter-spacing:.04em}
+.bn-road ul{margin:0;padding-left:1.1rem;color:var(--bn-muted)}
+.bn-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:1px solid var(--bn-line)}
+.bn-logos{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1.5rem}
+.bn-logos span{display:inline-flex;background:#fff;border-radius:10px;padding:8px 12px}
+.bn-logos img{height:52px;width:auto;display:block}
+.bn-team .bn-card h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;font-size:1.15rem;margin:.15rem 0 .35rem}
+.bn-team .role{color:var(--bn-sun);font-size:.85rem;font-weight:700;letter-spacing:.04em}
+.bn-team p{color:var(--bn-muted);margin:0;font-size:.98rem}
+.bn-cta{text-align:center}
+.bn-cta .bn-h,.bn-cta .bn-lead{margin-left:auto;margin-right:auto}
+.bn-btns{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin:1.75rem 0 0}
+.bn-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.25rem;border-radius:10px;font-weight:700;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.bn-btn.solid{background:var(--bn-green);border-color:var(--bn-green)}
+.bn-btn:hover,.bn-btn:focus-visible{filter:brightness(1.15)}
+.bn-meet{margin-top:2.5rem;text-align:left}
+.bn-meet h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;font-size:1.05rem;margin:0 0 .35rem}
+.bn-meet p{color:var(--bn-muted);margin:0;font-size:.98rem}
+.bn-contact{margin-top:2rem;color:var(--bn-muted)}
+.bn-contact a{color:#fff}
+.bn-foot{padding:2.5rem clamp(1.25rem,5vw,4rem);border-top:1px solid var(--bn-line);color:var(--bn-muted);font-size:.875rem}
+.bn-foot a{color:#fff}
+.bn-foot p{margin:.35rem 0;max-width:90ch}
+.bn-after a:focus-visible,.bn-top a:focus-visible{outline:3px solid var(--bn-sun);outline-offset:2px}
+/* each section's text shows only while it is pinned near the top, so it never slides over the drawing */
+.section-sticky{transition:opacity .35s ease}
+.section-sticky.bn-off{opacity:0}
+@media (prefers-reduced-motion:reduce){.section-sticky{transition:none}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+<header class="bn-top">
+  <a class="bn-logo" href="../" aria-label="BioNode website home"><img src="../assets/img/bionode_logo.png" alt="BioNode" width="46" height="40"></a>
+  <nav aria-label="Story page">
+    <a href="../">← BioNode home</a>
+    <a class="bn-hide-s" href="../#film">Film</a>
+    <a href="#bn-contact">Contact</a>
+  </nav>
+</header>
   <main id="main" tabindex="-1">
-    <div id="scroll-container" style="height:10000px;">
+    <div id="scroll-container" style="height:12400px;">
       <div style="height:100vh;"></div>
     <section class="scroll-section" style="height:1400px; position:relative; z-index:10;">
-      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:center; overflow:hidden;">
         <div class="section-content" data-reveal="mask" style="text-align:center; padding:2rem; max-width:800px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
           <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Bangladesh Innovates · CES 2027</p>
           <h1 class="sc-display sc-statement" style="color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Waste in. Fuel out.</h1>
-          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 auto 1.5rem;">BioNode is a micro-refinery the size of about two shipping containers, designed to turn six kinds of organic waste into vehicle fuel and bio-fertiliser.</p>
-        </div>
-      </div>
-    </section>
-    <section class="scroll-section" aria-hidden="true" style="height:700px; position:relative; z-index:10;"></section>
-    <section class="scroll-section" style="height:1500px; position:relative; z-index:10;">
-      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:center; justify-content:flex-start; overflow:hidden;">
-        <div class="section-content" data-reveal="stagger" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
-          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">The problem</p>
-          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">36% of our grid gas was imported.</h2>
-          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">That was the LNG share in FY 2025-26. Meanwhile rice straw burns in the fields, water hyacinth chokes the canals and Dhaka&#x27;s market waste rots by the tonne.</p>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 auto 1.5rem;">BioNode is a micro-refinery designed to fit in about two shipping containers and turn six kinds of organic waste into vehicle fuel and bio-fertiliser.</p>
         </div>
       </div>
     </section>
     <section class="scroll-section" style="height:1800px; position:relative; z-index:10;">
-      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-end; justify-content:flex-start; overflow:hidden;">
-        <div class="section-content" data-reveal="scale" style="text-align:left; padding:0 clamp(2rem, 8vw, 8rem) clamp(3rem, 10vh, 7rem); max-width:900px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
-          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Our answer</p>
-          <h2 class="sc-display sc-statement" style="color:var(--sc-ink, #ffffff); margin-bottom:1rem;">We replaced the chemist with software.</h2>
-          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">BioNode OS reads the reactor live and re-tunes the blend, so a missing waste is a schedule change, not a shutdown.</p>
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:flex-start; overflow:hidden;">
+        <div class="section-content" data-reveal="rise" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">The problem</p>
+          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">36% of our grid gas was imported.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">That was the LNG share in FY 2025-26. Meanwhile market waste rots, water hyacinth chokes the canals and rice straw is burned in the fields.</p>
         </div>
       </div>
     </section>
-    <section class="scroll-section" style="height:1300px; position:relative; z-index:10;">
-      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:center; justify-content:flex-end; overflow:hidden;">
-        <div class="section-content" data-reveal="fade" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
-          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">How it is designed to work</p>
-          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Shred. Digest. Clean. Compress.</h2>
-          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">Market waste, rice straw, water hyacinth, banana stem, poultry litter and mill waste in; 200-bar BioCNG and bio-fertiliser out. About 2 tonnes of waste a day per node (design target).</p>
+    <section class="scroll-section" style="height:1600px; position:relative; z-index:10;">
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:center; overflow:hidden;">
+        <div class="section-content" data-reveal="scale" style="text-align:center; padding:2rem; max-width:800px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Our answer</p>
+          <h2 class="sc-display sc-statement" style="color:var(--sc-ink, #ffffff); margin-bottom:1rem;">We replaced the chemist with software.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 auto 1.5rem;">Older biogas plants ran on one waste and stopped when it ran out. BioNode OS is designed to read the reactor live and re-tune the blend for whatever arrives.</p>
         </div>
       </div>
     </section>
     <section class="scroll-section" style="height:1200px; position:relative; z-index:10;">
-      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:center; justify-content:flex-start; overflow:hidden;">
-        <div class="section-content" data-reveal="fade" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
-          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Where we are</p>
-          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Designed. Simulated. Now building.</h2>
-          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">Process design and simulation are done, and BioNode OS runs on simulated data. Our first prototype reactor is being built; no reactor has run yet.</p>
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:flex-start; overflow:hidden;">
+        <div class="section-content" data-reveal="rise" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Step 1 · Shred and blend</p>
+          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Six wastes in, one recipe.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">Market waste, rice straw, water hyacinth, banana stem, poultry litter and dung, and agro-mill waste. Straw and banana stem are shredded first; BioNode OS sets the blend.</p>
         </div>
       </div>
     </section>
-    <section class="scroll-section" style="height:1100px; position:relative; z-index:10;">
-      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden;">
-        <div class="section-content" data-reveal="rise" style="text-align:center; padding:2rem; max-width:800px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
-          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Las Vegas · 6–9 January 2027</p>
-          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Build the first node with us.</h2>
-          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 auto 1.5rem;">Mohammed Towhiduzzaman, lead founder · S.M. Abdullah and Abir Chowdhury, co-founders. BEAR Summit 2026 · CES Pavilion Top 10.</p>
-          <a href="mailto:bionodebd@gmail.com" style="display:inline-block; background:var(--sc-accent, #7c3aed); color:#fff; padding:0.875rem 2rem; border-radius:var(--sc-radius, 0.5rem); font-weight:600; text-decoration:none; font-size:1rem;">Email BioNode</a>
+    <section class="scroll-section" style="height:1300px; position:relative; z-index:10;">
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:flex-end; overflow:hidden;">
+        <div class="section-content" data-reveal="rise" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Step 2 · Digest</p>
+          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Bacteria make the gas.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">In a sealed tank the blend becomes raw biogas. BioNode OS is designed to read acidity, temperature and gas quality, and correct the feed before the reactor sours.</p>
+        </div>
+      </div>
+    </section>
+    <section class="scroll-section" style="height:1400px; position:relative; z-index:10;">
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:flex-start; overflow:hidden;">
+        <div class="section-content" data-reveal="rise" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">Steps 3 and 4 · Clean and compress</p>
+          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Vehicle fuel at 200 bar.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">The gas is dried, filtered and upgraded to vehicle-grade methane, then filled into cylinders for CNG vehicles.</p>
+        </div>
+      </div>
+    </section>
+    <section class="scroll-section" style="height:1200px; position:relative; z-index:10;">
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:flex-end; overflow:hidden;">
+        <div class="section-content" data-reveal="rise" style="text-align:left; padding:2rem clamp(2rem, 8vw, 8rem); max-width:620px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">What comes out</p>
+          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">Fuel for the road. Fertiliser for the soil.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 0 1.5rem;">BioCNG, planned at about 10% below the pump price, and bio-fertiliser from what is left in the tank. About 80 Nm³ of gas a day per node (estimate).</p>
+        </div>
+      </div>
+    </section>
+    <section class="scroll-section" style="height:1500px; position:relative; z-index:10;">
+      <div class="section-sticky" style="position:sticky; top:0; height:100vh; display:flex; align-items:flex-start; justify-content:center; overflow:hidden;">
+        <div class="section-content" data-reveal="fade" style="text-align:center; padding:2rem; max-width:800px; box-sizing:content-box; transition:opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),clip-path 0.7s cubic-bezier(0.25,0.46,0.45,0.94);">
+          <p class="eyebrow" style="font-size:0.875rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--sc-accent-text, #ede9fe); margin-bottom:0.75rem;">The vision</p>
+          <h2 class="sc-display" style="font-size:calc(var(--sc-heading-size, clamp(2rem,min(5vw,6vh),4rem)) * var(--sc-fit, 1)); font-weight:var(--sc-display-weight, 900); line-height:1; letter-spacing:var(--sc-display-tracking, -0.03em); text-transform:var(--sc-display-case, none); color:var(--sc-ink, #ffffff); margin-bottom:1rem;">A node at every market and mill.</h2>
+          <p style="font-size:var(--sc-body-size, 1.125rem); line-height:1.7; color:var(--sc-muted, rgba(255,255,255,0.72)); max-width:var(--sc-measure, 600px); margin:0 auto 1.5rem;">About 300 nodes of 2 tonnes would turn about 600 tonnes of waste a day into about 24,000 Nm³ of vehicle fuel, made in Bangladesh (design estimate).</p>
         </div>
       </div>
     </section>
     </div>
-    <canvas id="scroll-canvas" role="img" aria-label="Slow-moving deep green gradient background"></canvas>
-  </main>
+    <canvas id="scroll-canvas" role="img" aria-label="Illustration of the BioNode design, not yet built: a Dhaka market, a canal of water hyacinth and burning straw, then a containerised BioNode node that shreds, digests, cleans and compresses the gas into cylinders for a CNG auto-rickshaw."></canvas>
+  <div class="bn-after">
+
+  <section class="bn-sec" aria-labelledby="bn-numbers">
+    <div class="bn-wrap">
+      <p class="bn-eye">One node, in numbers</p>
+      <h2 class="bn-h" id="bn-numbers">What one BioNode is designed to do.</h2>
+      <div class="bn-grid bn-g3">
+        <div class="bn-card bn-stat"><b>6</b><span>kinds of organic waste, one reactor</span><i>Design</i></div>
+        <div class="bn-card bn-stat"><b>≈ 2 t</b><span>of waste a day per node</span><i>Design target</i></div>
+        <div class="bn-card bn-stat"><b>≈ 2</b><span>shipping containers per node</span><i>Design target</i></div>
+        <div class="bn-card bn-stat"><b>200 bar</b><span>vehicle-grade BioCNG, filled on site</span><i>Design target</i></div>
+        <div class="bn-card bn-stat"><b>≈ 80 Nm³</b><span>of BioCNG a day per node</span><i>Estimate</i></div>
+        <div class="bn-card bn-stat"><b>≈ 10%</b><span>below the pump CNG price</span><i>Planned</i></div>
+      </div>
+      <p class="bn-note">Node figures are design estimates from published co-digestion yields, to be measured on the prototype. Nm³ means normal cubic metres: gas measured at atmospheric pressure, before it is compressed.</p>
+    </div>
+  </section>
+
+  <section class="bn-sec alt" aria-labelledby="bn-earn">
+    <div class="bn-wrap">
+      <p class="bn-eye">Business model</p>
+      <h2 class="bn-h" id="bn-earn">Paid to take the waste. Paid for what it makes.</h2>
+      <p class="bn-lead">Most biogas plants buy their feedstock. A BioNode is designed to be paid to accept it, then sell two products made from it.</p>
+      <div class="bn-split" role="img" aria-label="Planned income: about half from BioCNG fuel, about half from waste fees and bio-fertiliser"><div class="a">BioCNG fuel · about half</div><div class="b">Waste fees + fertiliser · about half</div></div>
+      <ul class="bn-list">
+        <li><span class="bn-num">1</span><span><b>BioCNG fuel.</b> Vehicle-grade gas at 200 bar, sold on site below the CNG pump price.</span></li>
+        <li><span class="bn-num">2</span><span><b>Waste-collection fees.</b> Markets, mills and farms pay to have their organic waste taken away.</span></li>
+        <li><span class="bn-num">3</span><span><b>Bio-fertiliser.</b> Dried, bagged digestate for farms and nurseries.</span></li>
+        <li><span class="bn-num">4</span><span><b>BioNode OS licensing.</b> The control software, licensed to other biogas operators.</span></li>
+        <li><span class="bn-num">5</span><span><b>Node export.</b> Containerised nodes sold and installed in other countries.</span></li>
+        <li><span class="bn-num">+</span><span><b>Carbon credits.</b> Verified emission reductions, as extra upside.</span></li>
+      </ul>
+      <p class="bn-note">This is the plan. The cost model behind it is an estimate and is shared under NDA.</p>
+    </div>
+  </section>
+
+  <section class="bn-sec" aria-labelledby="bn-os">
+    <div class="bn-wrap bn-grid bn-g2">
+      <figure class="bn-fig">
+        <img src="../assets/img/hero_dashboard.jpg" alt="The BioNode OS dashboard: the six-waste blend, digestion stages, gas upgrading and sensor readings" width="1400" height="860" loading="lazy">
+        <figcaption>BioNode OS, running on simulated data. It is not connected to a reactor.</figcaption>
+      </figure>
+      <div>
+        <p class="bn-eye">BioNode OS</p>
+        <h2 class="bn-h" id="bn-os">The software does the chemist's job.</h2>
+        <ul class="bn-list">
+          <li><span class="bn-num">1</span><span><b>Early warning:</b> spots a souring reactor and corrects the feed.</span></li>
+          <li><span class="bn-num">2</span><span><b>Blend optimisation:</b> the best safe recipe for whatever waste arrives.</span></li>
+          <li><span class="bn-num">3</span><span><b>Gas forecasting:</b> plans fuel sales and cylinder filling.</span></li>
+          <li><span class="bn-num">4</span><span><b>Energy management:</b> runs compression when power is cheapest.</span></li>
+          <li><span class="bn-num">5</span><span><b>Feedstock scheduling:</b> keeps the reactor fed all year.</span></li>
+          <li><span class="bn-num">6</span><span><b>Predictive maintenance:</b> less downtime on critical equipment.</span></li>
+        </ul>
+        <div class="bn-btns" style="justify-content:flex-start"><a class="bn-btn solid" href="../BioNode_OS_Dashboard.html" target="_blank" rel="noopener">Open the dashboard</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bn-sec alt" aria-labelledby="bn-today">
+    <div class="bn-wrap">
+      <p class="bn-eye">Status · updated 6 December 2026</p>
+      <h2 class="bn-h" id="bn-today">Where BioNode is today.</h2>
+      <p class="bn-lead">No reactor has been built and nothing has been measured yet. This is where the work stands.</p>
+      <ul class="bn-status">
+        <li><span class="bn-badge bn-done">Done</span><span><b>Process design.</b> Six feedstocks, about 2 tonnes a day in about two shipping containers. Design only.</span></li>
+        <li><span class="bn-badge bn-done">Done</span><span><b>BioNode OS.</b> Control software and dashboard, running on simulated reactor data.</span></li>
+        <li><span class="bn-badge bn-done">Done</span><span><b>Cost model.</b> Built from published co-digestion yields. An estimate.</span></li>
+        <li><span class="bn-badge bn-build">Building</span><span><b>First prototype reactor.</b> Being built now, with sensors.</span></li>
+        <li><span class="bn-badge bn-sel">Selected</span><span><b>CES 2027,</b> Bangladesh Innovates pavilion, Innovation 3 of 16; <b>BEAR Summit 2026,</b> CES Pavilion Top 10.</span></li>
+        <li><span class="bn-badge bn-plan">Planned</span><span><b>Reactor tests, 2027.</b> 28 days of stable digestion on changing waste; measured gas yield and quality.</span></li>
+        <li><span class="bn-badge bn-plan">Planned</span><span><b>Full chain.</b> From waste to a filled 200-bar cylinder, under the Department of Explosives and BSTI rules.</span></li>
+        <li><span class="bn-badge bn-not">Not yet</span><span><b>Measured results.</b> None yet. Each one will go into the <a href="https://github.com/smabdullahfaraby/bionode/blob/main/EVIDENCE.md" style="color:#fff">evidence log</a>.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bn-sec bn-road" aria-labelledby="bn-road">
+    <div class="bn-wrap">
+      <p class="bn-eye">The road ahead</p>
+      <h2 class="bn-h" id="bn-road">From one reactor to a national network.</h2>
+      <div class="bn-grid bn-g4">
+        <div class="bn-card"><div class="yr">2027</div><h3>Prove</h3><ul><li>Launch at CES 2027</li><li>Bench proof on a real reactor</li><li>Full chain to a filled cylinder</li></ul></div>
+        <div class="bn-card"><div class="yr">2028–2029</div><h3>Cluster</h3><ul><li>Node-1 on a waste contract</li><li>Dhaka pilot: Gabtoli, Sayedabad, Mohakhali</li></ul></div>
+        <div class="bn-card"><div class="yr">2030–2032</div><h3>Fleet</h3><ul><li>Nodes nationwide</li><li>BioNode OS licensed to other operators</li><li>First node exports from 2031</li></ul></div>
+        <div class="bn-card"><div class="yr">2033–2036</div><h3>Export</h3><ul><li>More nodes in Vietnam, Nigeria, Myanmar and Pakistan</li></ul></div>
+      </div>
+      <p class="bn-note">A plan, not a promise: each step depends on the one before it and on funding.</p>
+    </div>
+  </section>
+
+  <section class="bn-sec alt" aria-labelledby="bn-seen">
+    <div class="bn-wrap">
+      <p class="bn-eye">Recognition</p>
+      <h2 class="bn-h" id="bn-seen">Selected for the CES Pavilion Top 10.</h2>
+      <p class="bn-lead">The team showed BioNode OS at the National Semiconductor Symposium &amp; BEAR Summit 2026 in Dhaka, where BioNode was selected for the CES Pavilion Top 10, and then for Bangladesh Innovates at CES 2027.</p>
+      <div class="bn-grid bn-g3 bn-photos">
+        <img src="../assets/img/summit_1.jpg" alt="The BioNode team on stage at the National Semiconductor Symposium and BEAR Summit 2026" width="1000" height="750" loading="lazy">
+        <img src="../assets/img/summit_2.jpg" alt="BioNode team members with a visitor at the BioNode stand, BEAR Summit 2026" width="1000" height="750" loading="lazy">
+        <img src="../assets/img/summit_3.jpg" alt="Two BioNode team members at the stand, with BioNode OS on a laptop" width="1000" height="750" loading="lazy">
+      </div>
+      <div class="bn-logos" aria-label="Programme logos">
+        <span><img src="../assets/img/partner_bsia.png" alt="Bangladesh Semiconductor Industry Association (BSIA)" loading="lazy"></span>
+        <span><img src="../assets/img/partner_silicon_river.png" alt="Silicon River" loading="lazy"></span>
+        <span><img src="../assets/img/partner_silicon_river_student.png" alt="Silicon River Student Branch" loading="lazy"></span>
+        <span><img src="../assets/img/partner_ces2027.png" alt="CES 2027" loading="lazy"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bn-sec bn-team" aria-labelledby="bn-team">
+    <div class="bn-wrap">
+      <p class="bn-eye">The team</p>
+      <h2 class="bn-h" id="bn-team">Engineers and builders.</h2>
+      <div class="bn-grid bn-g4">
+        <div class="bn-card"><div class="role">Lead founder · MD &amp; CTO</div><h3>Mohammed Towhiduzzaman</h3><p>Leads the company, the reactor and BioNode OS.</p></div>
+        <div class="bn-card"><div class="role">Co-founder · Chairman &amp; COO</div><h3>S.M. Abdullah</h3><p>Operations, partnerships and investors.</p></div>
+        <div class="bn-card"><div class="role">Co-founder · CPO</div><h3>Abir Chowdhury</h3><p>Product. Originated the BioNode idea.</p></div>
+        <div class="bn-card"><div class="role">To be hired</div><h3>CEO</h3><p>After the post-CES investment round.</p></div>
+      </div>
+      <p class="bn-note">Founding team · team pool: Nayeem (builds the prototype reactor), Tanzil Ehsan (US representative), Kazi Riasat Alvee (online presence), M K Fahim Sahariar, Md Tasfique Noor and Zahid Hasan. The team studied at Aalborg University, KUET, AIUB, IIUC and the University of Dhaka.</p>
+    </div>
+  </section>
+
+  <section class="bn-sec alt bn-cta" id="bn-contact" aria-labelledby="bn-cta">
+    <div class="bn-wrap">
+      <p class="bn-eye">Las Vegas · 6–9 January 2027</p>
+      <h2 class="bn-h" id="bn-cta">Build the first node with us.</h2>
+      <p class="bn-lead">Meet us at the Bangladesh Innovates pavilion at CES 2027, or write to us before then.</p>
+      <div class="bn-grid bn-g3 bn-meet">
+        <div class="bn-card"><h3>Investors and climate funds</h3><p>Partners for the round that builds Node-1, our first node on a waste contract.</p></div>
+        <div class="bn-card"><h3>Technology partners</h3><p>Gas-upgrading, compressor and gas-sensor suppliers for small-scale biomethane.</p></div>
+        <div class="bn-card"><h3>Operators abroad</h3><p>Cities, markets and biogas operators with the same waste problem.</p></div>
+      </div>
+      <div class="bn-btns">
+        <a class="bn-btn solid" href="mailto:bionodebd@gmail.com">Email BioNode</a>
+        <a class="bn-btn" href="../#contact">Request investor materials</a>
+        <a class="bn-btn" href="../#film">Watch the film</a>
+      </div>
+      <p class="bn-contact"><a href="mailto:bionodebd@gmail.com">bionodebd@gmail.com</a> · Mohammed Towhiduzzaman <a href="tel:+8801704366839">+880 1704 366 839</a> · S.M. Abdullah <a href="tel:+8801711939214">+880 1711 939 214</a></p>
+    </div>
+  </section>
+
+  <footer class="bn-foot">
+    <div class="bn-wrap">
+      <p><a href="../">← Back to the BioNode website</a> · <a href="../#documents">Documents</a> · <a href="https://github.com/smabdullahfaraby/bionode/blob/main/EVIDENCE.md">Evidence log</a></p>
+      <p>The scroll animation is an illustration of the BioNode design. No reactor has been built; BioNode OS runs on simulated data.</p>
+      <p>LNG share: Petrobangla figures, via Bonik Barta (2026). Node figures are design estimates from published co-digestion yields, to be measured on the prototype.</p>
+      <p>© 2026 the BioNode founders. All rights reserved. Prepared with the help of AI tools. Updated 8 December 2026.</p>
+    </div>
+  </footer>
+</div>
+<script>
+(function () {
+  var secs = [].slice.call(document.querySelectorAll('.scroll-section')).filter(function (s) { return s.querySelector('.section-sticky'); });
+  var queued = false;
+  function update() {
+    queued = false;
+    var vh = window.innerHeight;
+    secs.forEach(function (s) {
+      var r = s.getBoundingClientRect();
+      var on = r.top <= vh * 0.12 && r.bottom >= vh * 0.88;
+      s.querySelector('.section-sticky').classList.toggle('bn-off', !on);
+    });
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  update();
+})();
+</script>
+</main>
   <div id="scroll-hint" aria-hidden="true">
     <span>Scroll</span>
     <div class="arrow"></div>
@@ -193,10 +468,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:not([tabi
   if (!canvas) return;
   var ctx = canvas.getContext('2d');
 
-  var desktopCount = 180;
-  var mobileCount = 180;
+  var desktopCount = 240;
+  var mobileCount = 240;
   var hasMobile = true;
-  var totalScrollHeight = 10000;
+  var totalScrollHeight = 12400;
   var framesDir = 'frames';
   var framesMobileDir = 'frames-mobile';
 
