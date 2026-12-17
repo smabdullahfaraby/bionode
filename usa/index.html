@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BioNode for the USA · Farm and food waste in, fuel and fertilizer out</title>
+<meta name="description" content="BioNode is a two-container micro-refinery designed to turn about 2 tonnes a day of mixed organic waste into vehicle-grade renewable natural gas and fertilizer. Which US wastes fit, what changes for a US node, and how to work with us. Design stage; nothing is running in the US yet. CES 2027, Innovation 3.">
+<meta name="theme-color" content="#0a3161">
+<link rel="canonical" href="https://smabdullahfaraby.github.io/bionode/usa/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BioNode">
+<meta property="og:title" content="BioNode for the USA · Farm and food waste in, fuel and fertilizer out">
+<meta property="og:description" content="Five of BioNode's six wastes have a clear US match. Design stage; nothing is running in the US yet. Meet us at CES 2027, Bangladesh Innovates pavilion.">
+<meta property="og:url" content="https://smabdullahfaraby.github.io/bionode/usa/">
+<meta property="og:image" content="https://smabdullahfaraby.github.io/bionode/assets/img/og_card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BioNode: waste in, vehicle fuel and fertilizer out. CES 2027, Innovation 3.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/bionode_mark.png">
+<link rel="preload" href="../assets/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Barlow";font-weight:400;src:url("../assets/fonts/barlow-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Barlow";font-weight:600;src:url("../assets/fonts/barlow-latin-600-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Montserrat";font-weight:700;src:url("../assets/fonts/montserrat-latin-700-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Montserrat";font-weight:800;src:url("../assets/fonts/montserrat-latin-800-normal.woff2") format("woff2");font-display:swap}
+:root{--navy:#0a3161;--usred:#b31942;--dark:#0b3b36;--brand:#0d5c52;--accent:#b4e04b;--ink:#0c2f2b;--text:#1d2f2b;--mist:#e2efe9;--line:#c9dcd5;--muted:#4c625d;--bg:#f4f8f6;--red:#f42a41;--on-dark:#cfe3dd;--head:"Montserrat",system-ui,sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:84px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55}
+::selection{background:var(--accent);color:var(--ink)}
+a{color:inherit;text-underline-offset:3px}
+p,li{text-wrap:pretty}
+h2,h3{text-wrap:balance}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.hero :focus-visible,.panel.dark :focus-visible,.mbar :focus-visible,.steps .dk :focus-visible{outline-color:var(--accent)}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--accent);color:var(--ink);font-family:var(--body);font-weight:600;font-size:15px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(6px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+header.top .home{display:flex;align-items:center;min-height:44px;padding:4px 0}
+header.top img{height:52px;width:auto;display:block}
+nav ul{display:flex;gap:4px;margin:0;padding:0;list-style:none}
+nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;color:var(--brand);white-space:nowrap}
+nav a:hover{background:var(--mist);color:var(--ink)}
+nav a[aria-current="true"]{background:var(--mist);color:var(--ink);box-shadow:inset 0 -2px 0 var(--brand)}
+nav a.usa{box-shadow:inset 0 -2px 0 #8eaedb}
+header.top:after{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--usred) 0 50%,var(--accent) 50% 53%,var(--navy) 53%)}
+
+/* hero */
+.hero{background:linear-gradient(118deg,#0a3161 0%,#0a2f57 32%,#0b3b36 74%,#0a463f 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:center;padding-top:56px;padding-bottom:60px}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(32px,4.6vw,54px);line-height:1.08;margin:0 0 16px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+.hero .copy{max-width:56ch;color:var(--on-dark);font-size:18px;margin:0 0 14px}
+.stage{display:flex;gap:10px;align-items:baseline;max-width:56ch;margin:0 0 24px;font-size:15.5px;color:var(--on-dark)}
+.stage b{flex:none;font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--ink);background:var(--accent);border-radius:5px;padding:3px 7px}
+.hero .btns{margin-bottom:18px}
+.hero .meta{margin:0;font-size:14.5px;color:#a9c8bf}
+.hero figure{margin:0;position:relative}
+.hero figure:before{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:var(--accent);right:-12%;top:-16%;z-index:0;opacity:.9}
+.hero figure img{position:relative;z-index:1;display:block;width:100%;height:auto;border-radius:14px;border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero figcaption{position:relative;z-index:1;margin-top:10px;font-size:13.5px;color:#a9c8bf}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15.5px;text-decoration:none;border-radius:10px;padding:11px 17px;border:1.5px solid var(--brand);color:var(--brand);background:#fff;min-height:46px;cursor:pointer;transition:background-color .15s,color .15s}
+.btn:hover{background:var(--mist)}
+.btn.solid{background:var(--brand);color:#fff}
+.btn.solid:hover{background:#0a4a42}
+.btn.lime{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.btn.lime:hover{background:#a3d23a;border-color:#a3d23a}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:18px;height:18px;flex:none}
+.tlink{font-family:var(--body);font-weight:600;font-size:16px;color:#fff;display:inline-flex;align-items:center;min-height:46px;padding:0 4px}
+
+/* Bangladesh and USA band */
+.duo{background:#fff;border-bottom:1px solid var(--line)}
+.duo .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch;padding-top:22px;padding-bottom:22px}
+.duo h2{font-size:clamp(21px,2.3vw,26px);margin:0;align-self:center;max-width:20ch}
+.duo h2 .bd{color:var(--brand)}
+.duo h2 .us{color:var(--navy)}
+.duo a.door{display:flex;flex-direction:column;justify-content:space-between;gap:6px;text-decoration:none;border-radius:14px;padding:16px 18px;min-height:96px;color:#fff;transition:transform .15s}
+.duo a.door:hover{transform:translateY(-2px)}
+.duo a.door small{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:.9px;text-transform:uppercase;opacity:.85}
+.duo a.door b{font-family:var(--head);font-weight:800;font-size:19px;line-height:1.2}
+.duo a.door span{font-size:15px;opacity:.92}
+.duo a.door.bd{background:var(--brand);box-shadow:inset 0 -4px 0 var(--red)}
+.duo a.door.us{background:var(--navy);box-shadow:inset 0 -4px 0 var(--usred)}
+.duo a.door:focus-visible{outline-color:var(--accent)}
+.usdocs{margin:18px 0 0;font-size:15.5px;color:var(--muted)}
+.usdocs a{color:var(--navy);font-weight:600}
+@media(max-width:900px){.duo .wrap{grid-template-columns:1fr 1fr}.duo h2{grid-column:1/-1;max-width:none}}
+@media(max-width:600px){.duo .wrap{grid-template-columns:1fr}}
+
+/* problem */
+.problem{background:#fff;border-bottom:1px solid var(--line)}
+.problem .wrap{padding-top:30px;padding-bottom:30px;display:flex;gap:28px;align-items:center}
+.problem .num{flex:none;font-family:var(--head);font-weight:800;font-size:clamp(44px,6vw,64px);line-height:1;color:var(--usred);letter-spacing:-1px}
+.problem p{margin:0;max-width:60ch;font-size:18px}
+.problem small{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+
+/* sections */
+main section{padding:64px 0 8px}
+h2{font-family:var(--head);font-weight:800;font-size:clamp(25px,3.2vw,34px);line-height:1.15;color:var(--ink);margin:0 0 10px;letter-spacing:-.3px;max-width:26ch}
+h3{font-family:var(--head);font-weight:800;color:var(--ink)}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 26px;font-size:17.5px}
+.note{font-size:15px;color:var(--muted);max-width:64ch;margin:16px 0 0}
+.tag{font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted)}
+.tag.sim{color:#7a6310}
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0;padding:0;list-style:none}
+.steps li{background:var(--mist);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px;font-size:16px}
+.steps li.dk{background:var(--dark);border-color:var(--dark);color:var(--on-dark)}
+.steps .step{display:block;font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--brand)}
+.steps .dk .step{color:var(--accent)}
+.steps b{display:block;font-family:var(--head);font-weight:800;font-size:18px;color:var(--ink);margin:6px 0 6px}
+.steps .dk b{color:#fff}
+.inputs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.inputs li{font-size:15px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.inputs li.lbl{background:none;border:0;padding-left:0;color:var(--muted);font-weight:400}
+.out{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.out b{font-family:var(--head);font-weight:800;color:var(--ink)}
+.out span{color:#3c524d}
+.spec{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.spec div{padding:16px 18px;border-left:1px solid var(--line)}
+.spec div:first-child{border-left:0}
+.spec dt{font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted)}
+.spec dd{margin:4px 0 0;font-family:var(--head);font-weight:800;font-size:20px;color:var(--ink)}
+.spec dd small{display:block;font-family:var(--body);font-weight:400;font-size:14.5px;color:#3c524d}
+
+/* media */
+.film{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+.film video{width:100%;aspect-ratio:16/9;display:block;border-radius:14px;background:#07302c;box-shadow:0 10px 30px rgba(0,0,0,.16)}
+.film h3{font-size:20px;margin:6px 0 8px}
+.film ol{margin:0 0 14px;padding-left:20px;font-size:16px;color:#3c524d}
+.film li{margin:4px 0}
+.film p{font-size:15.5px;color:var(--muted);margin:0 0 14px}
+
+/* status */
+.status{margin:0;padding:0;list-style:none;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.status li{display:grid;grid-template-columns:112px minmax(0,230px) minmax(0,1fr);gap:18px;align-items:baseline;padding:15px 20px;border-top:1px solid var(--line)}
+.status li:first-child{border-top:0}
+.badge{justify-self:start;font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.6px;text-transform:uppercase;border-radius:6px;padding:4px 8px;line-height:1.2}
+.b-done{background:#dcefe6;color:#0b5a3f}
+.b-build{background:#eef6cf;color:#4a5a0b}
+.b-plan{background:#e4ecf2;color:#2f4a5e}
+.b-not{background:#fde2e5;color:#9a1424}
+.status b{font-family:var(--head);font-weight:800;font-size:16px;color:var(--ink)}
+.status span.d{font-size:16px;color:#3c524d}
+.status a{color:var(--brand);font-weight:600}
+.recog{margin-top:26px}
+.recog h3{font-size:20px;margin:0 0 6px}
+.recog > p{margin:0 0 14px;color:var(--muted);max-width:64ch}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0}
+.photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:12px;border:1px solid var(--line)}
+.programme{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:18px;background:var(--mist);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.programme p{margin:0 8px 0 0;font-size:15px;color:var(--muted);flex:1 1 220px}
+.programme img{height:60px;width:auto;display:block;border-radius:6px}
+
+/* documents */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(0,0,0,.05)}
+.card .thumb{display:block;aspect-ratio:4/3;background:var(--mist);overflow:hidden;border-bottom:1px solid var(--line)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+@media (prefers-reduced-motion:no-preference){.card .thumb img{transition:transform .35s cubic-bezier(.2,.7,.2,1)}.card:hover .thumb img{transform:scale(1.03)}}
+.card .body{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:18px;margin:6px 0 6px}
+.card p{font-size:15.5px;color:#41544f;margin:0 0 16px;flex:1}
+.card .btn{font-size:15px;padding:9px 14px}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0;padding:0;list-style:none}
+.team li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px}
+.team li.open{background:transparent;border-style:dashed}
+.team .role{display:block;font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--brand)}
+.team b{display:block;font-family:var(--head);font-weight:800;font-size:17px;line-height:1.25;color:var(--ink);margin:6px 0 6px}
+.team span.d{font-size:15px;color:#41544f}
+.more{margin-top:18px;display:grid;gap:10px}
+.more p{margin:0;font-size:15.5px;color:var(--muted);max-width:62ch}
+.more p b{font-weight:600;color:var(--ink)}
+
+/* faq */
+.faq{max-width:820px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 2px;font-family:var(--body);font-weight:600;font-size:18.5px;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";flex:none;width:11px;height:11px;border-right:2.5px solid var(--brand);border-bottom:2.5px solid var(--brand);transform:rotate(45deg) translateY(-3px)}
+.faq details[open] summary:after{transform:rotate(225deg) translateY(-2px)}
+.faq details p{margin:0 0 16px;max-width:68ch;color:#3c524d}
+
+/* contact */
+.request{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch;margin-top:20px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.panel h3{font-size:20px;margin:0 0 8px}
+.panel ul{margin:10px 0 18px;padding-left:20px}
+.panel li{margin:6px 0}
+.panel .small{font-size:15px;color:var(--muted);margin:14px 0 0}
+.copyrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font-size:15px;color:var(--muted)}
+.copyrow code{font-family:inherit;font-weight:600;color:var(--ink)}
+.copy-btn{font-family:var(--body);font-weight:600;font-size:15px;color:var(--brand);background:#fff;border:1.5px solid var(--line);border-radius:8px;min-height:44px;padding:0 12px;cursor:pointer}
+.copy-btn:hover{border-color:var(--brand)}
+.panel.dark{background:var(--dark);color:var(--on-dark);border-color:var(--dark)}
+.panel.dark h3{color:#fff}
+.panel.dark ul.clist{list-style:none;margin:12px 0 0;padding:0}
+.clist li{margin:0}
+.clist a,.clist .who{display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 0;color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.14)}
+.clist .who{font-weight:400;color:var(--on-dark);min-height:0;padding:12px 0 6px;border-bottom:0}
+.clist .who b{color:#fff;font-weight:600}
+.clist li:last-child a{border-bottom:0}
+.clist a:hover span{text-decoration:underline}
+.clist svg{width:18px;height:18px;flex:none;color:var(--accent)}
+
+footer{margin-top:64px;background:#fff;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding-top:22px;padding-bottom:26px;font-size:14.5px;color:var(--muted)}
+footer img{height:48px;width:auto;display:block}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+footer a{color:var(--brand);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+
+.mbar{display:none}
+
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.spec{grid-template-columns:1fr 1fr}.spec div:nth-child(3){border-left:0}.spec div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .request,.film{grid-template-columns:1fr}
+  .status li{grid-template-columns:100px minmax(0,1fr);gap:4px 14px}
+  .status span.d{grid-column:2}
+}
+@media(max-width:760px){
+  header.top .wrap{flex-direction:column;align-items:stretch;gap:0;min-height:0;padding:0}
+  header.top .home{padding:6px 16px 0;align-self:flex-start}
+  header.top img{height:44px}
+  nav{overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  nav::-webkit-scrollbar{display:none}
+  nav ul{padding:2px 44px 6px 12px;width:max-content}
+  nav a{min-height:44px}
+  html{scroll-padding-top:112px}
+  .photos{grid-template-columns:1fr 1fr}
+  .photos img:nth-child(3){display:none}
+}
+@media(max-width:600px){
+  body{font-size:16.5px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .wrap{padding:0 16px}
+  .hero .wrap{padding-top:34px;padding-bottom:40px}
+  .hero .btns .btn{flex:1 1 100%}
+  .problem .wrap{flex-direction:column;align-items:flex-start;gap:8px}
+  main section{padding-top:48px}
+  .cards,.team,.steps{grid-template-columns:1fr}
+  .spec{grid-template-columns:1fr}
+  .spec div{border-left:0;border-top:1px solid var(--line)}
+  .spec div:first-child{border-top:0}
+  .status li{grid-template-columns:1fr;gap:6px;padding:14px 16px}
+  .status span.d{grid-column:1}
+  .programme img{height:50px}
+  .panel{padding:20px}
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--dark);box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+  .mbar .btn{flex:1;min-height:48px}
+  .mbar.hide{transform:translateY(110%)}
+}
+@media(max-width:600px) and (prefers-reduced-motion:no-preference){.mbar{transition:transform .25s cubic-bezier(.2,.7,.2,1)}}
+
+/* USA page */
+.eyebrow{margin:0 0 10px;font-family:var(--body);font-weight:600;font-size:13px;letter-spacing:1.1px;text-transform:uppercase;color:#a8c4e6}
+.problem small a{color:var(--muted)}
+.wtable{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:16px}
+.wtable th,.wtable td{text-align:left;vertical-align:top;padding:14px 16px;border-top:1px solid var(--line)}
+.wtable thead th{border-top:0;background:var(--mist);font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted)}
+.wtable td b{display:block;font-family:var(--head);font-weight:800;font-size:16.5px;color:var(--ink);margin-bottom:2px}
+.wtable td small{display:block;font-size:14.5px;color:var(--muted);margin-top:4px}
+.wtable .bdf{color:#3c524d;width:17%}
+.wtable .fit{width:15%}
+.fitb{display:inline-block;font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.6px;text-transform:uppercase;border-radius:6px;padding:4px 8px;line-height:1.2}
+.f-good{background:#dcefe6;color:#0b5a3f}
+.f-blend{background:#eef6cf;color:#4a5a0b}
+.f-swap{background:#e4ecf2;color:#0a3161}
+.answer{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:14px;padding:18px 20px;margin:0 0 22px;max-width:880px}
+.answer b.big{flex:none;font-family:var(--head);font-weight:800;font-size:30px;line-height:1;color:var(--navy)}
+.answer p{margin:0}
+.changes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0;padding:0;list-style:none}
+.changes li{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:14px;padding:16px 18px 18px;font-size:16px;color:#3c524d}
+.changes li:nth-child(2n){border-top-color:var(--accent)}
+.changes b{display:block;font-family:var(--head);font-weight:800;font-size:17px;color:var(--ink);margin:0 0 6px}
+.callout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--navy);color:#d6e2f2;border-radius:16px;padding:28px;box-shadow:inset 0 -5px 0 var(--usred)}
+.callout h3{color:#fff;font-size:22px;margin:0 0 8px}
+.callout p{margin:0 0 8px}
+.callout ul{margin:6px 0 0;padding-left:20px}
+.callout li{margin:3px 0}
+.callout .btns{justify-content:flex-start}
+.callout :focus-visible{outline-color:var(--accent)}
+.bdbox{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-left:6px solid var(--brand);border-radius:14px;padding:24px 26px;box-shadow:inset 0 -3px 0 var(--red)}
+.bdbox .tagline{font-family:var(--head);font-weight:800;font-size:20px;color:var(--ink);margin:0 0 8px}
+.bdbox p{margin:0 0 10px}
+.teamline{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;max-width:880px}
+.teamline p{margin:0 0 12px}
+@media(max-width:1000px){.changes{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.callout,.bdbox{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .wtable thead{display:none}
+  .wtable,.wtable tbody,.wtable tr,.wtable td{display:block;width:auto}
+  .wtable tr{border-top:1px solid var(--line);padding:12px 16px}
+  .wtable tr:first-child{border-top:0}
+  .wtable td{border-top:0;padding:4px 0}
+  .wtable .bdf,.wtable .fit{width:auto}
+  .wtable .bdf:before{content:"In Bangladesh: ";font-weight:600;color:var(--muted)}
+}
+@media(max-width:600px){.changes{grid-template-columns:1fr}.callout{padding:22px}.answer{flex-direction:column;gap:6px}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="../" aria-label="BioNode home page"><img src="../assets/img/bionode_logo.png" alt="BioNode" width="60" height="52"></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="../story/">Story</a></li>
+        <li><a class="usa" href="./" aria-current="page">USA</a></li>
+        <li><a href="#status">Status</a></li>
+        <li><a href="../#documents">Documents</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">For US farms, food businesses and towns</p>
+      <h1>Farm and food waste in. <span>Vehicle fuel and fertilizer out.</span></h1>
+      <p class="copy">BioNode is a micro-refinery designed to fit in about two shipping containers and turn about 2 tonnes (about 2.2 US tons) of mixed organic waste a day into vehicle-grade renewable natural gas (RNG) and fertilizer. Its software, BioNode OS, is designed to do the job of an on-site chemist, so a small site can run a digester without one.</p>
+      <p class="stage"><b>Status</b><span>Designed in Bangladesh, where the first prototype reactor is being built. No reactor has been built or tested yet, and nothing is running in the US yet.</span></p>
+      <div class="btns">
+        <a class="btn lime" href="#wastes">Which US wastes fit</a>
+        <a class="btn ghost" href="../BioNode_OS_Dashboard.html" target="_blank" rel="noopener">Open BioNode OS</a>
+        <a class="tlink" href="#partners">Have waste and a site? Talk to us →</a>
+      </div>
+      <p class="meta">Bangladesh Innovates pavilion · CES 2027 · Las Vegas, January 6–9, 2027 · Innovation 3 of 16</p>
+    </div>
+    <figure>
+      <img src="../assets/img/hero_dashboard.jpg" alt="The BioNode OS dashboard: the waste blend, digestion stages, gas upgrading and sensor readings" width="1400" height="860">
+      <figcaption>BioNode OS, the node's control software · running on simulated data, not connected to a reactor</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="problem">
+  <div class="wrap">
+    <div class="num" aria-hidden="true">58%</div>
+    <p><strong>An estimated 58% of the methane that escapes from US municipal landfills comes from food waste.</strong> Food is about a quarter of what goes into US landfills, and from 1990 to 2020 the methane from landfilled food waste rose by 295%. Digesting that waste instead makes fuel and fertilizer from it.<small>Source: <a href="https://www.epa.gov/land-research/quantifying-methane-emissions-landfilled-food-waste">US EPA, Quantifying Methane Emissions from Landfilled Food Waste, 2023</a>.</small></p>
+  </div>
+</div>
+
+<main id="main">
+  <section id="how">
+    <div class="wrap">
+      <h2>One small node, many kinds of waste.</h2>
+      <p class="lead">Most digesters are built for one kind of waste. BioNode is designed to run on a changing mix, with BioNode OS re-tuning the blend as it changes. The four steps are the same in the US as in Bangladesh.</p>
+      <ol class="steps">
+        <li><span class="step">Step 1</span><b>Collect, prepare, blend</b>Straw and plant waste are shredded; packaging is removed from food waste. BioNode OS sets the recipe for the blend.</li>
+        <li class="dk"><span class="step">Step 2 · BioNode OS</span><b>Digest</b>Anaerobic digestion makes biogas. BioNode OS reads acidity, temperature and gas quality and re-tunes the blend.</li>
+        <li><span class="step">Step 3</span><b>Clean</b>The biogas is upgraded to vehicle-grade methane, also called renewable natural gas (RNG).</li>
+        <li><span class="step">Step 4</span><b>Compress or use</b>The gas is compressed for vehicles, or used on site. What is left becomes fertilizer.</li>
+      </ol>
+      <dl class="spec" aria-label="Per node, design estimates">
+        <div><dt>Waste</dt><dd>≈ 2.2 US tons/day<small>about 2 tonnes, per node (design)</small></dd></div>
+        <div><dt>Size</dt><dd>≈ 2 containers<small>shipping containers per node (design)</small></dd></div>
+        <div><dt>Gas</dt><dd>≈ 3,000 ft³/day<small>about 80 Nm³ of RNG per node (estimate)</small></dd></div>
+        <div><dt>Fuel</dt><dd>≈ 23 GGE/day<small>gasoline gallon equivalents (estimate)</small></dd></div>
+      </dl>
+      <p class="note">Design estimates from published co-digestion yields for the Bangladesh blend, to be measured on the prototype. The yield of a US blend will differ: food waste gives more gas than manure, and straw gives less. These are gross figures: heating, cleaning and compression use part of the energy, which the prototype will measure. 80 Nm³ (normal cubic metres) is about 3,000 standard cubic feet; one gasoline gallon equivalent (GGE) is about 127 cubic feet of natural gas.</p>
+    </div>
+  </section>
+
+  <section id="wastes">
+    <div class="wrap">
+      <h2>Do the six BioNode wastes exist in the US?</h2>
+      <div class="answer"><b class="big">5 of 6</b><p><strong>Five of the six have a clear US match, and one is swapped.</strong> Banana stem is not a US waste in volume (a little is grown in Hawaii, Florida and Puerto Rico), so its place in the blend goes to fruit and vegetable culls. The design stays the same: six kinds of waste, one reactor, one software.</p></div>
+      <table class="wtable">
+        <thead><tr><th scope="col">In Bangladesh</th><th scope="col">In the US</th><th scope="col">Fit (our design view)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="bdf">Market waste</td>
+            <td><b>Food waste</b>Grocery stores, restaurants, school and college cafeterias, food banks.<small>About a quarter of what goes into US landfills (EPA). Packaging must be removed first.</small></td>
+            <td class="fit"><span class="fitb f-good">Good fit</span></td>
+          </tr>
+          <tr>
+            <td class="bdf">Poultry litter and dung</td>
+            <td><b>Dairy manure and poultry litter</b>Small and mid-size dairy, poultry and other livestock farms.<small>About 400 digesters run on US livestock farms (EPA AgSTAR, 2025). One node takes about the manure of a small dairy herd. Poultry litter is high in ammonia, so BioNode OS limits its share.</small></td>
+            <td class="fit"><span class="fitb f-good">Good fit</span></td>
+          </tr>
+          <tr>
+            <td class="bdf">Agro-mill waste</td>
+            <td><b>Food-processing waste</b>Brewers' spent grain, cheese whey, juice and fruit pulp, bakery waste.<small>Often wet and easy to digest. Acidic streams such as whey need a careful dose.</small></td>
+            <td class="fit"><span class="fitb f-good">Good fit</span></td>
+          </tr>
+          <tr>
+            <td class="bdf">Rice straw</td>
+            <td><b>Rice straw and other crop straw</b>Rice in Arkansas, California, Louisiana, Missouri, Texas and Mississippi.<small>California has limited rice straw burning since the 1991 Rice Straw Burning Reduction Act. Straw is collected and shredded first, and digests slowly.</small></td>
+            <td class="fit"><span class="fitb f-blend">In a blend</span></td>
+          </tr>
+          <tr>
+            <td class="bdf">Water hyacinth</td>
+            <td><b>Water hyacinth and other floating weeds</b>Florida, Louisiana, Texas and the California Delta.<small>Florida controls 20,000–30,000 acres of floating plants a year (University of Florida IFAS). Mostly water, so it works best in a blend. Plants must be harvested, not sprayed with herbicide, before going to the tank.</small></td>
+            <td class="fit"><span class="fitb f-blend">In a blend</span></td>
+          </tr>
+          <tr>
+            <td class="bdf">Banana stem</td>
+            <td><b>Fruit and vegetable culls</b>Produce that farms and packing sheds cannot sell.<small>Takes the place of banana stem in the blend: wet plant matter that digests well.</small></td>
+            <td class="fit"><span class="fitb f-swap">Swapped</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">"Fit" is our design view from published yields, not a test result. Every US blend needs its own tests. Sources: <a href="https://www.epa.gov/land-research/quantifying-methane-emissions-landfilled-food-waste">US EPA, 2023</a>; <a href="https://www.epa.gov/agstar/agstar-data-and-trends">EPA AgSTAR data and trends</a>; <a href="https://ww2.arb.ca.gov/sites/default/files/classic/research/apr/reports/l2075.pdf">California Air Resources Board, rice straw</a>; <a href="https://edis.ifas.ufl.edu/publication/AG385">UF/IFAS, Waterhyacinth: Florida's Worst Floating Weed</a>.</p>
+    </div>
+  </section>
+
+  <section id="changes">
+    <div class="wrap">
+      <h2>What changes for a US node.</h2>
+      <p class="lead">The reactor and BioNode OS stay the same. These parts change for US sites. All of them are plans; none has been built or tested.</p>
+      <ul class="changes">
+        <li><b>A front end for US waste</b>A step to remove packaging from food waste, and screens for grit and bedding in manure and litter.</li>
+        <li><b>Gas used close to home</b>A node makes too little gas for a pipeline. It is designed to fuel a farm's or a fleet's natural gas vehicles, or to give heat and power on site.</li>
+        <li><b>Winter heating</b>The tank must stay warm. In northern winters that takes more energy, which the prototype will help us measure.</li>
+        <li><b>US units and words</b>BioNode OS in tons, cubic feet and gallons of gasoline equivalent, and RNG instead of BioCNG.</li>
+        <li><b>US rules</b>Each state has its own permits for handling waste, for air and water, and for selling fertilizer. Fueling vehicles follows US codes such as NFPA 52. We have not started US permit work.</li>
+        <li><b>Fertilizer for US soils</b>The digestate is designed to be sold or used as fertilizer, under each state's rules, and tested for nutrients first.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="wrap">
+      <h2>Where BioNode is today.</h2>
+      <p class="lead">Updated 17 December 2026. No reactor has been built, nothing has been measured, and nothing is running in the US.</p>
+      <ul class="status">
+        <li><span class="badge b-done">Done</span><b>Process design</b><span class="d">Six feedstocks, about 2 tonnes a day in about two shipping containers. Design only.</span></li>
+        <li><span class="badge b-done">Done</span><b>BioNode OS</b><span class="d">Control software and dashboard, running on simulated reactor data.</span></li>
+        <li><span class="badge b-build">Building</span><b>First prototype reactor</b><span class="d">Being built now in Bangladesh, with sensors.</span></li>
+        <li><span class="badge b-done">Selected</span><b>CES 2027</b><span class="d">Bangladesh Innovates pavilion, Innovation 3 of 16.</span></li>
+        <li><span class="badge b-plan">Planned</span><b>Reactor tests, 2027</b><span class="d">In Bangladesh: 28 days of stable digestion on changing waste, with measured gas yield and quality.</span></li>
+        <li><span class="badge b-plan">Planned</span><b>US blend tests</b><span class="d">Tests on US-type blends such as food waste, manure and whey. No date yet.</span></li>
+        <li><span class="badge b-plan">Looking</span><b>US partners and sites</b><span class="d">After the Bangladesh tests. We are looking for farms, food businesses, towns and universities.</span></li>
+        <li><span class="badge b-not">Not yet</span><b>US company and permits</b><span class="d">None yet. No US company, site, partner or customer.</span></li>
+      </ul>
+      <div class="programme">
+        <p>Selected for Bangladesh Innovates at CES 2027. Program logos:</p>
+        <img src="../assets/img/partner_bsia.png" alt="Bangladesh Semiconductor Industry Association (BSIA)" width="122" height="60" loading="lazy">
+        <img src="../assets/img/partner_silicon_river.png" alt="Silicon River" width="51" height="60" loading="lazy">
+        <img src="../assets/img/partner_silicon_river_student.png" alt="Silicon River Student Branch" width="69" height="60" loading="lazy">
+        <img src="../assets/img/partner_ces2027.png" alt="CES 2027" width="77" height="60" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="partners">
+    <div class="wrap">
+      <div class="callout">
+        <div>
+          <h3>Have organic waste and a site in the US? Talk to us.</h3>
+          <p>We are looking for partners for US tests, after our reactor tests in Bangladesh:</p>
+          <ul>
+            <li>Dairy, poultry and rice farms</li>
+            <li>Food processors, breweries and creameries</li>
+            <li>Towns and water managers dealing with water hyacinth</li>
+            <li>Universities and extension services</li>
+          </ul>
+          <p style="margin-top:10px">No date is set yet. We will tell you plainly what the node can and cannot do.</p>
+        </div>
+        <div class="btns">
+          <a class="btn lime" href="mailto:bionodebd@gmail.com?subject=BioNode%20in%20the%20USA&amp;body=Hello%2C%0A%0AI%20am%20interested%20in%20BioNode%20in%20the%20USA.%0A%0AName%3A%0AFarm%20or%20organization%3A%0AState%3A%0AKind%20of%20waste%20and%20rough%20amount%20a%20day%3A%0A%0AThank%20you.">Email us about a US site</a>
+          <a class="btn ghost" href="#contact">Meet us at CES 2027</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bangladesh">
+    <div class="wrap">
+      <h2>Bangladesh, our first test site.</h2>
+      <div class="bdbox">
+        <div>
+          <p class="tagline">Waste in. Vehicle fuel and fertiliser out.</p>
+          <p>BioNode started in Bangladesh, where market waste rots, rice straw is burned in the fields and the country imports more and more gas. The first prototype reactor is being built there, for market waste, rice straw, water hyacinth, banana stem, poultry litter and dung, and agro-mill waste.</p>
+        </div>
+        <div class="btns">
+          <a class="btn solid" href="../">See BioNode in Bangladesh</a>
+          <a class="btn" href="../#film">Watch the film</a>
+          <a class="btn" href="../#documents">Read the documents</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <h2>The team.</h2>
+      <div class="teamline">
+        <p>Led by <strong>Mohammed Towhiduzzaman</strong> (lead founder, Managing Director and CTO), with co-founders <strong>S.M. Abdullah</strong> (Chairman and COO) and <strong>Abir Chowdhury</strong> (CPO). <strong>Tanzil Ehsan</strong> is our US representative (founding team · team pool).</p>
+        <a class="btn" href="../#team">Full team →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Questions from US farms and businesses.</h2>
+      <div class="faq">
+        <details>
+          <summary>Can I buy a BioNode in the US?</summary>
+          <p>Not yet. The first prototype reactor is being built in Bangladesh. We test there in 2027, then look for US sites to test with.</p>
+        </details>
+        <details>
+          <summary>How much waste does one node take?</summary>
+          <p>About 2 tonnes (about 2.2 US tons) a day, by design. That suits a small farm, a food business or a town's collection route. Larger sites could use more than one node.</p>
+        </details>
+        <details>
+          <summary>Can it take packaged food waste?</summary>
+          <p>Only after the packaging is removed. A US node is planned with a step for that, or the waste can arrive already unpacked.</p>
+        </details>
+        <details>
+          <summary>Will it work in a cold winter?</summary>
+          <p>The tank has to stay warm, so a node in a cold state uses more of its own energy for heating. The prototype will help us measure how much.</p>
+        </details>
+        <details>
+          <summary>Can the gas go into the gas pipeline?</summary>
+          <p>A single node makes too little gas for that. It is designed for vehicles or for heat and power on site.</p>
+        </details>
+        <details>
+          <summary>Where do the numbers come from?</summary>
+          <p>From published co-digestion yields for the Bangladesh blend. They are design estimates and gross figures. Measured results will go into the <a href="https://github.com/smabdullahfaraby/bionode/blob/main/EVIDENCE.md">evidence log</a>.</p>
+        </details>
+        <details>
+          <summary>How do investors get the deck?</summary>
+          <p>Email us. We send a short NDA; once it is signed, we share the investor deck, the node cost model and the prototype plan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Talk to us.</h2>
+      <div class="request">
+        <div class="panel">
+          <h3>Meet us at CES 2027</h3>
+          <p>Bangladesh Innovates pavilion, Innovation 3 of 16. Las Vegas, January 6–9, 2027.</p>
+          <ul>
+            <li>Farms, food businesses and towns: ask about US tests</li>
+            <li>Investors: the deck and the cost model are shared under a short NDA</li>
+          </ul>
+          <div class="btns"><a class="btn solid" href="mailto:bionodebd@gmail.com?subject=BioNode%20in%20the%20USA&amp;body=Hello%2C%0A%0AName%3A%0AOrganization%3A%0AWhat%20I%20would%20like%20to%20talk%20about%3A%0A%0AThank%20you.">Email us</a></div>
+          <div class="copyrow">No mail app? Write to <code>bionodebd@gmail.com</code> <button class="copy-btn" type="button" data-copy="bionodebd@gmail.com">Copy address</button><span class="copied" role="status" aria-live="polite"></span></div>
+        </div>
+        <div class="panel dark">
+          <h3>Contact</h3>
+          <ul class="clist">
+            <li><a href="mailto:bionodebd@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><span>bionodebd@gmail.com</span></a></li>
+            <li class="who"><span><b>Mohammed Towhiduzzaman</b> · lead founder, MD &amp; CTO</span></li>
+            <li><a href="tel:+8801704366839"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+880 1704 366 839</span></a></li>
+            <li class="who"><span><b>S.M. Abdullah</b> · co-founder, Chairman &amp; COO</span></li>
+            <li><a href="tel:+8801711939214"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+880 1711 939 214</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/img/bionode_logo.png" alt="BioNode" width="56" height="48">
+    <div class="links"><a href="../">BioNode in Bangladesh (home)</a><a href="../story/">The story</a><a href="https://github.com/smabdullahfaraby/bionode/blob/main/EVIDENCE.md">Evidence log</a><span>Updated 17 December 2026</span></div>
+    <span>© 2026 the BioNode founders. All rights reserved. Prepared with the help of AI tools.</span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn lime" href="#partners">US sites</a>
+  <a class="btn ghost" href="#wastes">Which wastes fit</a>
+</div>
+
+<script>
+(function(){
+  var nav=document.querySelector('nav');
+  var links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var bar=document.getElementById('mbar');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        var a=map[e.target.id];
+        if(e.isIntersecting&&a){
+          links.forEach(function(l){l.removeAttribute('aria-current');});
+          a.setAttribute('aria-current','true');
+          if(nav.scrollWidth>nav.clientWidth){nav.scrollLeft=Math.max(0,a.offsetLeft-24);}
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s);});
+    var c=document.getElementById('contact');
+    if(bar&&c){new IntersectionObserver(function(es){bar.classList.toggle('hide',es[0].isIntersecting);},{threshold:0.05}).observe(c);}
+  }
+  [].forEach.call(document.querySelectorAll('[data-copy]'),function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy'),out=b.parentNode.querySelector('.copied');
+      function ok(){b.textContent='Copied';if(out)out.textContent='Address copied';setTimeout(function(){b.textContent='Copy address';},2000);}
+      function fail(){if(out)out.textContent='Select the address to copy it';}
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fail);}else{fail();}
+    });
+  });
+})();
+</script>
+</body>
+</html>

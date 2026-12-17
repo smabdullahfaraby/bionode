@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://smabdullahfaraby.github.io/bionode/"><b>🌐 Document room</b></a> ·
   <a href="https://smabdullahfaraby.github.io/bionode/BioNode_OS_Dashboard.html"><b>📊 BioNode OS dashboard (live demo, simulated data)</b></a> ·
+  <a href="https://smabdullahfaraby.github.io/bionode/usa/"><b>🇺🇸 BioNode for the USA</b></a> ·
   <a href="docs/BioNode_Project_Brief.pdf"><b>📄 Project brief</b></a> ·
   <a href="https://smabdullahfaraby.github.io/bionode/#film"><b>🎬 Film (2 min 27 s)</b></a>
 </p>
@@ -109,6 +110,7 @@ Everything on the dashboard is simulated. It is not connected to any reactor.
 |---|---|
 | `index.html` | Document room (published with GitHub Pages) |
 | `BioNode_OS_Dashboard.html` | BioNode OS dashboard demo on simulated data |
+| `usa/` | Page for US farms, food businesses and towns (17 December 2026): which US wastes fit (five of the six, banana stem swapped for fruit and vegetable culls), what changes for a US node, status. Linked as "USA" in the top menu. Nothing is running in the US yet |
 | `story/` | Scroll story page (trial, 8 December 2026), linked as "Story" in the top menu. Built with ScrollCraft; source in the Birikkhi repo, `ces27/bionode_scroll_site/` |
 | `docs/BioNode_CES2027_Product_Information.pdf` | CES 2027 product information sheet (2 pages) |
 | `docs/BioNode_Project_Brief.pdf` | Project brief, version 3.1 (7 pages) |

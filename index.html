@@ -24,7 +24,7 @@
 @font-face{font-family:"Barlow";font-weight:600;src:url("assets/fonts/barlow-latin-600-normal.woff2") format("woff2");font-display:swap}
 @font-face{font-family:"Montserrat";font-weight:700;src:url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2");font-display:swap}
 @font-face{font-family:"Montserrat";font-weight:800;src:url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2");font-display:swap}
-:root{--dark:#0b3b36;--brand:#0d5c52;--accent:#b4e04b;--ink:#0c2f2b;--text:#1d2f2b;--mist:#e2efe9;--line:#c9dcd5;--muted:#4c625d;--bg:#f4f8f6;--red:#f42a41;--on-dark:#cfe3dd;--head:"Montserrat",system-ui,sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+:root{--navy:#0a3161;--usred:#b31942;--dark:#0b3b36;--brand:#0d5c52;--accent:#b4e04b;--ink:#0c2f2b;--text:#1d2f2b;--mist:#e2efe9;--line:#c9dcd5;--muted:#4c625d;--bg:#f4f8f6;--red:#f42a41;--on-dark:#cfe3dd;--head:"Montserrat",system-ui,sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-padding-top:84px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -48,6 +48,8 @@ nav ul{display:flex;gap:4px;margin:0;padding:0;list-style:none}
 nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;color:var(--brand);white-space:nowrap}
 nav a:hover{background:var(--mist);color:var(--ink)}
 nav a[aria-current="true"]{background:var(--mist);color:var(--ink);box-shadow:inset 0 -2px 0 var(--brand)}
+nav a.usa{box-shadow:inset 0 -2px 0 #8eaedb}
+header.top:after{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--brand) 0 47%,var(--red) 47% 50%,var(--usred) 50% 53%,var(--navy) 53%)}
 
 /* hero */
 .hero{background:linear-gradient(160deg,var(--dark) 0%,#0a463f 55%,#07302c 100%);color:#fff;overflow:hidden}
@@ -76,6 +78,25 @@ h1 span{color:var(--accent)}
 .btn.ghost:hover{background:rgba(255,255,255,.1)}
 .btn svg{width:18px;height:18px;flex:none}
 .tlink{font-family:var(--body);font-weight:600;font-size:16px;color:#fff;display:inline-flex;align-items:center;min-height:46px;padding:0 4px}
+
+/* Bangladesh and USA band */
+.duo{background:#fff;border-bottom:1px solid var(--line)}
+.duo .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch;padding-top:22px;padding-bottom:22px}
+.duo h2{font-size:clamp(21px,2.3vw,26px);margin:0;align-self:center;max-width:20ch}
+.duo h2 .bd{color:var(--brand)}
+.duo h2 .us{color:var(--navy)}
+.duo a.door{display:flex;flex-direction:column;justify-content:space-between;gap:6px;text-decoration:none;border-radius:14px;padding:16px 18px;min-height:96px;color:#fff;transition:transform .15s}
+.duo a.door:hover{transform:translateY(-2px)}
+.duo a.door small{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:.9px;text-transform:uppercase;opacity:.85}
+.duo a.door b{font-family:var(--head);font-weight:800;font-size:19px;line-height:1.2}
+.duo a.door span{font-size:15px;opacity:.92}
+.duo a.door.bd{background:var(--brand);box-shadow:inset 0 -4px 0 var(--red)}
+.duo a.door.us{background:var(--navy);box-shadow:inset 0 -4px 0 var(--usred)}
+.duo a.door:focus-visible{outline-color:var(--accent)}
+.usdocs{margin:18px 0 0;font-size:15.5px;color:var(--muted)}
+.usdocs a{color:var(--navy);font-weight:600}
+@media(max-width:900px){.duo .wrap{grid-template-columns:1fr 1fr}.duo h2{grid-column:1/-1;max-width:none}}
+@media(max-width:600px){.duo .wrap{grid-template-columns:1fr}}
 
 /* problem */
 .problem{background:#fff;border-bottom:1px solid var(--line)}
@@ -254,11 +275,12 @@ footer a{color:var(--brand);font-weight:600;display:inline-flex;align-items:cent
     <nav aria-label="Sections">
       <ul>
         <li><a href="#how">How it works</a></li>
+        <li><a href="story/">Story</a></li>
+        <li><a class="usa" href="usa/">USA</a></li>
         <li><a href="#status">Status</a></li>
         <li><a href="#documents">Documents</a></li>
         <li><a href="#team">Team</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="story/">Story</a></li>
       </ul>
     </nav>
   </div>
@@ -281,6 +303,14 @@ footer a{color:var(--brand);font-weight:600;display:inline-flex;align-items:cent
       <img src="assets/img/hero_dashboard.jpg" alt="The BioNode OS dashboard: the six-waste blend, digestion stages, gas upgrading and sensor readings" width="1400" height="860">
       <figcaption>BioNode OS, the node's control software · running on simulated data, not connected to a reactor</figcaption>
     </figure>
+  </div>
+</div>
+
+<div class="duo">
+  <div class="wrap">
+    <h2><span class="bd">Built in Bangladesh.</span> <span class="us">Designed for the USA too.</span></h2>
+    <a class="door bd" href="#status"><small>Bangladesh · first test site</small><b>BioNode in Bangladesh ↓</b><span>Market waste, rice straw and water hyacinth into vehicle fuel and fertiliser.</span></a>
+    <a class="door us" href="usa/"><small>USA · farms, food businesses, towns</small><b>BioNode for the USA →</b><span>Which US wastes fit, what changes, and how to work with us.</span></a>
   </div>
 </div>
 
@@ -420,6 +450,7 @@ footer a{color:var(--brand);font-weight:600;display:inline-flex;align-items:cent
           </div>
         </article>
       </div>
+      <p class="usdocs">For US farms, food businesses and towns: <a href="usa/">which US wastes fit, and what changes for a US node →</a></p>
     </div>
   </section>
 
@@ -504,7 +535,7 @@ footer a{color:var(--brand);font-weight:600;display:inline-flex;align-items:cent
 <footer>
   <div class="wrap">
     <img src="assets/img/bionode_logo.png" alt="BioNode" width="56" height="48">
-    <div class="links"><a href="https://github.com/smabdullahfaraby/bionode/blob/main/EVIDENCE.md">Evidence log</a><span>Updated 6 December 2026</span></div>
+    <div class="links"><a href="usa/">BioNode for the USA</a><a href="story/">The story</a><a href="https://github.com/smabdullahfaraby/bionode/blob/main/EVIDENCE.md">Evidence log</a><span>Updated 17 December 2026</span></div>
     <span>© 2026 the BioNode founders. All rights reserved. Prepared with the help of AI tools.</span>
   </div>
 </footer>
@@ -517,7 +548,7 @@ footer a{color:var(--brand);font-weight:600;display:inline-flex;align-items:cent
 <script>
 (function(){
   var nav=document.querySelector('nav');
-  var links=[].slice.call(nav.querySelectorAll('a'));
+  var links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
   var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
   var bar=document.getElementById('mbar');
   if('IntersectionObserver' in window){
