@@ -172,8 +172,9 @@ bionodebd@gmail.com · [smabdullahfaraby.github.io/bionode](https://smabdullahfa
 
 ## Who made these files
 
-- **June to July 2026 (BEAR Summit 2026):** the BioNode pitch deck, one-page brief, investor Q&A, flyer, A2 poster, 10-year vision and strategy playbook were made by S.M. Abdullah and Abir Chowdhury, with Claude (an AI assistant). Copies are kept in [mkfahim/BioNode](https://github.com/mkfahim/BioNode).
-- **From December 2026:** this website and its documents were made by S.M. Abdullah with Claude. Commits written by Claude name S.M. Abdullah as co-author.
+- **The idea:** Abir Chowdhury first had the BioNode idea and made its first file.
+- **June to July 2026 (BEAR Summit 2026):** the BioNode pitch deck, one-page brief, investor Q&A, flyer, A2 poster, 10-year vision and strategy playbook were made by S.M. Abdullah with Claude (an AI assistant), with Abir Chowdhury. In September 2026 M K Fahim Shahariar and Md Tasfique Noor uploaded and organised copies in [mkfahim/BioNode](https://github.com/mkfahim/BioNode).
+- **From November 2026:** S.M. Abdullah has uploaded the new BioNode files, and this website since December 2026, made with Claude. Commits written by Claude name S.M. Abdullah as co-author.
 
 ## Copyright
 
