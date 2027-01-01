@@ -170,6 +170,11 @@ The investor deck, the node cost model and the prototype plan are shared on requ
 
 bionodebd@gmail.com · [smabdullahfaraby.github.io/bionode](https://smabdullahfaraby.github.io/bionode/)
 
+## Who made these files
+
+- **June to July 2026 (BEAR Summit 2026):** the BioNode pitch deck, one-page brief, investor Q&A, flyer, A2 poster, 10-year vision and strategy playbook were made by S.M. Abdullah and Abir Chowdhury, with Claude (an AI assistant). Copies are kept in [mkfahim/BioNode](https://github.com/mkfahim/BioNode).
+- **From December 2026:** this website and its documents were made by S.M. Abdullah with Claude. Commits written by Claude name S.M. Abdullah as co-author.
+
 ## Copyright
 
 © 2026 the BioNode founders. All rights reserved. Published for viewing only; see [`LICENSE.md`](LICENSE.md). Some documents were prepared with the help of AI tools.
